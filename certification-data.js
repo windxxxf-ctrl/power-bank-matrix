@@ -625,7 +625,11 @@ const certificationCatalog = [
         "verifyVariant": false
       }
     ],
-    "number": "",
-    "evidence": "整机证书编号待核"
+    "number": "2026010201900453",
+    "evidence": "证书原件",
+    "issued": "2026-10-13",
+    "expires": "2031-07-15",
+    "standard": "",
+    "publicSource": ""
   }
 ];

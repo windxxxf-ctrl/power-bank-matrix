@@ -526,7 +526,7 @@ const accessoryCatalog = {
     {
       "name": "小冰充 Lite",
       "connection": "单 USB-C",
-      "power": "45W / 部分页面标峰值 60W",
+      "power": "常规 PD 45W / AVS 最高 60W",
       "tags": [
         "USB-C",
         "45W",
@@ -534,7 +534,7 @@ const accessoryCatalog = {
         "AVS",
         "CQ23D"
       ],
-      "details": "所核主要 SKU 的京东选项标 60W，部分旧资料或规格值标 45W。实际额定、地区与协议档位按所购铭牌和说明核对。",
+      "details": "CQ23D 单 USB-C、100–240V 输入。苹果常规 PD 最高 45W，支持 AVS 的兼容设备在相应条件下最高 60W。冰透白款有单头和 1.2 米线套装。",
       "variants": [
         {
           "sku": "100235941541",
@@ -631,7 +631,7 @@ const accessoryCatalog = {
         }
       ],
       "image": "https://img30.360buyimg.com/n5/jfs/t1/586770/14/641/67666/6af27362F167ba125/0083320320c0bc92.jpg",
-      "note": "当前商品标题和既有型号口径存在差异，需确认实物型号与功率档。"
+      "note": "按选中 SKU 区分单头与套装。设备的实际功率取决于协议、线材与使用条件。"
     },
     {
       "name": "小冰充 Turbo-X",
