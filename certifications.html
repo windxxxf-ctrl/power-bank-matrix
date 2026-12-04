@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>整机 3C 证书｜图拉斯产品矩阵</title>
+  <style>
+    :root { color-scheme: light; --ink: #172641; --muted: #4d617f; --line: #d5e0ee; --brand: #203e68; }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: #eaf0f7; font: 15px/1.55 "Microsoft YaHei", system-ui, sans-serif; }
+    main { width: min(100% - 34px, 1200px); margin: 23px auto 36px; }
+    h1 { margin: 0 0 4px; font-size: clamp(23px, 4vw, 31px); }
+    p { margin: 0; }
+    .meta, #counter, .evidence, .note { color: var(--muted); }
+    .controls { display: flex; align-items: end; flex-wrap: wrap; gap: 10px; margin: 18px 0 12px; }
+    label { display: grid; gap: 4px; font-weight: 650; }
+    label:first-child { flex: 0 1 320px; }
+    input, select { min-width: 0; height: 40px; padding: 6px 11px; border: 1px solid #afc0d6; border-radius: 8px; background: white; color: var(--ink); font: inherit; font-weight: 450; }
+    #counter { align-self: end; line-height: 39px; }
+    a { color: #204f86; text-underline-offset: 3px; }
+    :focus-visible { outline: 2px solid #4173c5; outline-offset: 3px; }
+    .frame { overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+    table { border-collapse: collapse; width: 100%; text-align: left; min-width: 675px; }
+    th, td { padding: 10px 13px; vertical-align: top; border-bottom: 1px solid var(--line); }
+    th { background: #f1f6fc; color: var(--brand); }
+    tr:last-child td { border-bottom: 0; }
+    .version { font-weight: 750; }
+    .cert-number { font-weight: 750; font-variant-numeric: tabular-nums; }
+    .evidence, .note { font-size: 13px; }
+    details { min-width: 115px; }
+    summary { cursor: pointer; color: var(--brand); font-weight: 650; }
+    details ul { padding-left: 18px; margin: 4px 0; }
+    .foot { margin-top: 14px; }
+    @media (max-width: 560px) {
+      main { width: calc(100% - 24px); margin-top: 16px; }
+      label:first-child { flex: 1 1 180px; }
+      #counter { flex-basis: 100%; line-height: 1.6; }
+    }
+  </style>
+  <script defer src="certification-data.js?v=20261204d"></script>
+  <script defer src="certifications.js?v=20261204d"></script>
+</head>
+<body>
+<main>
+  <h1>整机 3C 证书</h1>
+  <p class="meta">图拉斯京东自营 · 核对日期 2026-12-04 · <a href="https://webdata.cqccms.com.cn/webdata/query/CCCCerti.do" target="_blank" rel="noopener noreferrer">CQC 证书状态查询</a></p>
+  <div class="controls">
+    <label>搜索<input type="search" id="search" placeholder="商品、型号、SKU 或证书编号" autocomplete="off"></label>
+    <label>商品类目<select id="category"><option value="">全部</option><option value="powerbank">充电宝</option><option value="charger">充电器</option></select></label>
+    <label>核对状态<select id="status"><option value="">全部</option><option value="known">已查证书编号</option><option value="pending">证书编号待核</option></select></label>
+    <p id="counter" role="status"></p>
+  </div>
+  <div class="frame" tabindex="0" aria-label="整机认证数据表">
+    <table aria-label="整机证书查询表">
+      <thead><tr><th scope="col">认证型号</th><th scope="col">商品</th><th scope="col">整机 CCC 证书</th><th scope="col">京东 SKU</th></tr></thead>
+      <tbody id="records"></tbody>
+    </table>
+  </div>
+  <p class="foot note">匹配时核对实物铭牌、证书所列型号和实时状态。证书编号待核的记录保留已核对的商品型号与 SKU。</p>
+  <p class="foot note">普通无源 USB 数据线按接口、线长、传输和功率规格选购。手表充电线等带功能模块的商品按实际结构和认证范围核对。充电头套装的证书按充电器整机型号查。<a href="https://www.cnca.gov.cn/hlwfw/ywzl/qzxcprz/ssgz/art/2026/art_5261f654e02d45edaf0805fb268c9fc9.html" target="_blank" rel="noopener noreferrer">国家认监委目录与实施规则</a></p>
+</main>
+</body>
+</html>

@@ -15,27 +15,53 @@ const accessoryCatalog = {
       "variants": [
         {
           "sku": "100424588460",
-          "label": "勃艮第红 · 1.2m"
+          "label": "勃艮第红 · 1.2m",
+          "spec": {
+            "material": "编织",
+            "current": "2.1–3A",
+            "chargerIncluded": false
+          }
         },
         {
           "sku": "100324977533",
-          "label": "勃艮第红 · 2m"
+          "label": "勃艮第红 · 2m（选项待核）",
+          "spec": {
+            "material": "编织",
+            "current": "2.1–3A",
+            "chargerIncluded": false,
+            "detailStatus": "当前选项待核"
+          }
         },
         {
           "sku": "100355706046",
-          "label": "白色"
+          "label": "冰透白 · 1.2m",
+          "spec": {
+            "material": "编织",
+            "current": "2.1–3A",
+            "chargerIncluded": false
+          }
         },
         {
           "sku": "100355706020",
-          "label": "白色 · 另一规格"
+          "label": "冰透白 · 2m",
+          "spec": {
+            "material": "编织",
+            "current": "2.1–3A",
+            "chargerIncluded": false
+          }
         },
         {
           "sku": "100280743372",
-          "label": "橙色 · 线长按选项"
+          "label": "星宇橙 · 2m",
+          "spec": {
+            "material": "编织",
+            "current": "2.1–3A",
+            "chargerIncluded": false
+          }
         }
       ],
       "image": "https://img30.360buyimg.com/n5/jfs/t1/550643/22/8410/2903046/6ae462deF5dff1eb8/008366c66c415157.png",
-      "note": "两条白色链接的线长请按选中规格核对。"
+      "note": "勃艮第红 2m 的店铺规格已有记录，京东当前所选款仍待核。"
     },
     {
       "name": "小冰线 Lite",
@@ -50,47 +76,97 @@ const accessoryCatalog = {
       "variants": [
         {
           "sku": "100264530373",
-          "label": "白色"
+          "label": "银白色 · 1.2m",
+          "spec": {
+            "material": "编织",
+            "current": "2.1–3A",
+            "chargerIncluded": false
+          }
         },
         {
           "sku": "100264530391",
-          "label": "白色 · 另一规格"
+          "label": "银白色 · 2m",
+          "spec": {
+            "material": "编织",
+            "current": "2.1–3A",
+            "chargerIncluded": false
+          }
         },
         {
           "sku": "100403929972",
-          "label": "款式见京东"
+          "label": "勃艮第红 · 2m",
+          "spec": {
+            "material": "编织",
+            "current": "2.1–3A",
+            "chargerIncluded": false
+          }
         },
         {
           "sku": "100403930004",
-          "label": "款式见京东"
+          "label": "勃艮第红 · 1.2m",
+          "spec": {
+            "material": "编织",
+            "current": "2.1–3A",
+            "chargerIncluded": false
+          }
         },
         {
           "sku": "100403929914",
-          "label": "款式见京东"
+          "label": "冰川蓝 · 1.2m",
+          "spec": {
+            "material": "编织",
+            "current": "2.1–3A",
+            "chargerIncluded": false
+          }
         },
         {
           "sku": "100310873589",
-          "label": "款式见京东"
+          "label": "冰川蓝 · 2m",
+          "spec": {
+            "material": "编织",
+            "current": "2.1–3A",
+            "chargerIncluded": false
+          }
         },
         {
           "sku": "100264530377",
-          "label": "橙色"
+          "label": "星宇橙 · 1.2m",
+          "spec": {
+            "material": "编织",
+            "current": "2.1–3A",
+            "chargerIncluded": false
+          }
         },
         {
           "sku": "100352951890",
-          "label": "橙色 · 另一规格"
+          "label": "星宇橙 · 2m",
+          "spec": {
+            "material": "编织",
+            "current": "2.1–3A",
+            "chargerIncluded": false
+          }
         },
         {
           "sku": "100264530375",
-          "label": "粉色"
+          "label": "粉色 · 1.2m",
+          "spec": {
+            "material": "编织",
+            "current": "2.1–3A",
+            "chargerIncluded": false
+          }
         },
         {
           "sku": "100352951878",
-          "label": "粉色 · 另一规格"
+          "label": "粉色 · 2m",
+          "spec": {
+            "material": "编织",
+            "current": "2.1–3A",
+            "chargerIncluded": false
+          }
         }
       ],
       "image": "https://img30.360buyimg.com/n5/jfs/t1/589546/21/6840/179826/6b0698d4Fc02a42c2/008346546583b219.jpg",
-      "note": "白色有不同规格，线长以下单页选项为准。"
+      "note": "白、红、蓝、橙、粉有 1.2m 和 2m，按具体 SKU 下单。"
     },
     {
       "name": "冰透线（悦芯 Lite）",
@@ -108,23 +184,66 @@ const accessoryCatalog = {
       "variants": [
         {
           "sku": "100205442511",
-          "label": "白色"
+          "label": "冰透白 · 1.2m",
+          "spec": {
+            "material": "编织",
+            "current": "2.1–3A",
+            "chargerIncluded": false
+          }
         },
         {
           "sku": "100330711523",
-          "label": "冰川蓝 · 1.2m"
+          "label": "冰川蓝 · 1.2m",
+          "spec": {
+            "material": "编织",
+            "current": "2.1–3A",
+            "chargerIncluded": false
+          }
         },
         {
           "sku": "100433694024",
-          "label": "勃艮第红 · 1.2m"
+          "label": "勃艮第红 · 1.2m",
+          "spec": {
+            "material": "编织",
+            "current": "2.1–3A",
+            "chargerIncluded": false
+          }
         },
         {
           "sku": "100331322183",
-          "label": "银白色 · 2m"
+          "label": "冰透白 · 2m",
+          "spec": {
+            "material": "编织",
+            "current": "2.1–3A",
+            "chargerIncluded": false
+          }
         },
         {
           "sku": "100205442515",
-          "label": "粉色 · 双 USB-C"
+          "label": "冰透粉 · 1.2m",
+          "spec": {
+            "material": "编织",
+            "current": "2.1–3A",
+            "chargerIncluded": false
+          }
+        },
+        {
+          "sku": "100434608624",
+          "label": "勃艮第红 · 2m",
+          "spec": {
+            "material": "编织",
+            "current": "2.1–3A",
+            "chargerIncluded": false
+          }
+        },
+        {
+          "sku": "100434608622",
+          "label": "冰川蓝 · 2m",
+          "spec": {
+            "material": "编织",
+            "current": "2.1–3A",
+            "chargerIncluded": false
+          }
         }
       ],
       "image": "https://img30.360buyimg.com/n5/jfs/t1/555453/21/5255/294227/6ae49fddF3f46598e/0083465465ded1c1.png",
@@ -144,15 +263,25 @@ const accessoryCatalog = {
       "variants": [
         {
           "sku": "100272481692",
-          "label": "白色"
+          "label": "冰透白 · 1.2m · Lightning",
+          "spec": {
+            "material": "编织",
+            "current": "2.1–3A",
+            "chargerIncluded": false
+          }
         },
         {
           "sku": "100205442491",
-          "label": "粉色 · Lightning"
+          "label": "冰透粉 · 1.2m · Lightning",
+          "spec": {
+            "material": "编织",
+            "current": "2.1–3A",
+            "chargerIncluded": false
+          }
         }
       ],
       "image": "https://img30.360buyimg.com/n5/jfs/t1/555453/21/5255/294227/6ae49fddF3f46598e/0083465465ded1c1.png",
-      "note": "京东同系列标题混用 60W，Lightning 版功率与线长按具体规格核对。"
+      "note": "京东共用的 60W 选项文字不作为 Lightning 端实际充电功率。选白或粉 1.2m 版本。"
     },
     {
       "name": "小晶线",
@@ -163,11 +292,16 @@ const accessoryCatalog = {
         "60W",
         "20V/3A"
       ],
-      "details": "双 USB-C，标示 20V⎓3A。线长和传输规格以下单页为准。",
+      "details": "星光白 1.2 米，双 USB-C，商品页标 60W。传输速率以规格说明为准。",
       "variants": [
         {
           "sku": "100424348042",
-          "label": "白色"
+          "label": "星光白 · 1.2m",
+          "spec": {
+            "material": "编织",
+            "current": "2.1–3A",
+            "chargerIncluded": false
+          }
         }
       ],
       "image": null,
@@ -187,36 +321,22 @@ const accessoryCatalog = {
       "variants": [
         {
           "sku": "100227286932",
-          "label": "白色"
+          "label": "白色 · 1m",
+          "spec": {
+            "material": "硅胶",
+            "interface": "USB-C → USB-C"
+          }
         },
         {
           "sku": "100227286926",
-          "label": "黑色 · 硅胶"
+          "label": "黑色 · 1m",
+          "spec": {
+            "material": "硅胶",
+            "interface": "USB-C → USB-C"
+          }
         }
       ],
       "image": "https://img30.360buyimg.com/n5/jfs/t1/567817/13/2472/305367/6ae4cadbF3da8194c/00832582587dcfb7.png",
-      "note": ""
-    },
-    {
-      "name": "冰透线（其他规格）",
-      "connection": "接头按选项",
-      "power": "按选中规格",
-      "tags": [
-        "冰透线",
-        "悦芯lite"
-      ],
-      "details": "与同系列通用标题共用展示。下单前确认两端接口、线长和端口最高档。",
-      "variants": [
-        {
-          "sku": "100434608624",
-          "label": "款式见京东"
-        },
-        {
-          "sku": "100434608622",
-          "label": "款式见京东"
-        }
-      ],
-      "image": null,
       "note": ""
     },
     {
@@ -230,19 +350,34 @@ const accessoryCatalog = {
         "1m",
         "1米"
       ],
-      "details": "磁吸用于线身收纳。1 米款有单独的商品标题，其他版本的功率、长度和传输规格按选中款查看。",
+      "details": "三款均为 1 米磁吸收纳线，京东参数列编织材质与 2.1–3A，未独立确认该组三款的协议、最大功率及传输速度。",
       "variants": [
         {
           "sku": "100447262838",
-          "label": "1m"
+          "label": "云朵白 · 1m",
+          "spec": {
+            "material": "编织",
+            "current": "2.1–3A",
+            "chargerIncluded": false
+          }
         },
         {
           "sku": "100337874981",
-          "label": "磁吸自收纳"
+          "label": "拽拽紫 · 1m",
+          "spec": {
+            "material": "编织",
+            "current": "2.1–3A",
+            "chargerIncluded": false
+          }
         },
         {
           "sku": "100447262924",
-          "label": "磁吸编织"
+          "label": "冰川蓝 · 1m",
+          "spec": {
+            "material": "编织",
+            "current": "2.1–3A",
+            "chargerIncluded": false
+          }
         }
       ],
       "image": null,
@@ -261,15 +396,24 @@ const accessoryCatalog = {
       "variants": [
         {
           "sku": "100285653095",
-          "label": "白色"
+          "label": "皓月白 · 挂饰款",
+          "spec": {
+            "kind": "智能手表充电线"
+          }
         },
         {
           "sku": "100285653139",
-          "label": "蓝色"
+          "label": "星空蓝 · 挂饰款",
+          "spec": {
+            "kind": "智能手表充电线"
+          }
         },
         {
           "sku": "100285653137",
-          "label": "粉色"
+          "label": "樱花粉 · 挂饰款",
+          "spec": {
+            "kind": "智能手表充电线"
+          }
         }
       ],
       "image": null,
@@ -288,11 +432,17 @@ const accessoryCatalog = {
       "variants": [
         {
           "sku": "100390373458",
-          "label": "白色"
+          "label": "银白色 · 插口折叠款",
+          "spec": {
+            "kind": "智能手表充电线"
+          }
         },
         {
           "sku": "100390373514",
-          "label": "粉色"
+          "label": "冰梅粉 · 插口折叠款",
+          "spec": {
+            "kind": "智能手表充电线"
+          }
         }
       ],
       "image": null,
@@ -315,27 +465,59 @@ const accessoryCatalog = {
       "variants": [
         {
           "sku": "100396380744",
-          "label": "冰川蓝 · 单头"
+          "label": "冰川蓝 · 60W 单头",
+          "spec": {
+            "model": "CQ36",
+            "input": "100–240V",
+            "protocol": "PD"
+          }
         },
         {
           "sku": "100304907245",
-          "label": "勃艮第红 · 单头"
+          "label": "勃艮第红 · 60W 单头",
+          "spec": {
+            "model": "CQ36",
+            "input": "100–240V",
+            "protocol": "PD"
+          }
         },
         {
           "sku": "100326424101",
-          "label": "勃艮第红 · 1.2m 套装"
+          "label": "勃艮第红 · 60W + 1.2m 线",
+          "spec": {
+            "model": "CQ36",
+            "input": "100–240V",
+            "protocol": "PD",
+            "output": "20V / 3A"
+          }
         },
         {
           "sku": "100398871264",
-          "label": "款式见京东"
+          "label": "冰透白 · 60W + 1.2m 线",
+          "spec": {
+            "model": "CQ36",
+            "input": "100–240V",
+            "protocol": "PD"
+          }
         },
         {
           "sku": "100398871282",
-          "label": "款式见京东"
+          "label": "冰透白 · 60W 单头",
+          "spec": {
+            "model": "CQ36",
+            "input": "100–240V",
+            "protocol": "PD"
+          }
         },
         {
           "sku": "100304907209",
-          "label": "款式见京东"
+          "label": "冰川蓝 · 60W + 1.2m 线",
+          "spec": {
+            "model": "CQ36",
+            "input": "100–240V",
+            "protocol": "PD",
+            "output": "15V / 3A"
+          }
         }
       ],
       "image": "https://img30.360buyimg.com/n5/jfs/t1/557079/24/10697/2876605/6af1644bFd9706f10/00835dc5dcac6c21.png",
@@ -352,43 +534,100 @@ const accessoryCatalog = {
         "AVS",
         "CQ23D"
       ],
-      "details": "同系列的额定、最大或协议档位可能不同。白色、蓝色、红色分别有单头和套装。",
+      "details": "所核主要 SKU 的京东选项标 60W，部分旧资料或规格值标 45W。实际额定、地区与协议档位按所购铭牌和说明核对。",
       "variants": [
         {
           "sku": "100235941541",
-          "label": "白色 · 单头"
+          "label": "冰透白 · 60W 单头",
+          "spec": {
+            "model": "CQ23D",
+            "input": "100–240V",
+            "protocol": "AVS",
+            "output": "20V / 3A"
+          }
         },
         {
           "sku": "100235942025",
-          "label": "白色 · 1.2m 套装"
+          "label": "冰透白 · 60W + 1.2m 线",
+          "spec": {
+            "model": "CQ23D",
+            "input": "100–240V",
+            "protocol": "AVS",
+            "output": "20V / 3A"
+          }
         },
         {
           "sku": "100306904577",
-          "label": "冰川蓝 · 单头"
+          "label": "冰川蓝 · 60W 单头",
+          "spec": {
+            "model": "CQ23D",
+            "input": "100–240V",
+            "protocol": "AVS",
+            "output": "20V / 3A"
+          }
         },
         {
           "sku": "100306904593",
-          "label": "冰川蓝 · 1.2m 套装"
+          "label": "冰川蓝 · 60W + 1.2m 线",
+          "spec": {
+            "model": "CQ23D",
+            "input": "100–240V",
+            "protocol": "AVS",
+            "output": "20V / 3A"
+          }
         },
         {
           "sku": "100398876028",
-          "label": "勃艮第红 · 单头"
+          "label": "勃艮第红 · 60W 单头",
+          "spec": {
+            "model": "CQ23D",
+            "input": "100–240V",
+            "protocol": "AVS",
+            "output": "20V / 3A"
+          }
         },
         {
           "sku": "100306904555",
-          "label": "勃艮第红 · 1.2m 套装"
+          "label": "勃艮第红 · 60W + 1.2m 线",
+          "spec": {
+            "model": "CQ23D",
+            "input": "100–240V",
+            "protocol": "AVS",
+            "output": "20V / 3A"
+          }
         },
         {
           "sku": "100314853222",
-          "label": "款式见京东"
+          "label": "款式见京东",
+          "spec": {
+            "model": "CQ23D",
+            "input": "100–240V",
+            "protocol": "AVS",
+            "output": "15V / 3A",
+            "detailStatus": "当前选项待核"
+          }
         },
         {
           "sku": "100326418342",
-          "label": "款式见京东"
+          "label": "款式见京东",
+          "spec": {
+            "model": "CQ23D",
+            "input": "100–240V",
+            "protocol": "AVS",
+            "output": "20V / 3A",
+            "detailStatus": "当前选项待核"
+          }
         },
         {
           "sku": "100244619163",
-          "label": "款式见京东"
+          "label": "款式见京东",
+          "spec": {
+            "model": "CQ23D",
+            "input": "100–240V",
+            "protocol": "AVS",
+            "output": "20V / 3A",
+            "detailStatus": "当前选项待核"
+          }
         }
       ],
       "image": "https://img30.360buyimg.com/n5/jfs/t1/586770/14/641/67666/6af27362F167ba125/0083320320c0bc92.jpg",
@@ -408,23 +647,48 @@ const accessoryCatalog = {
       "variants": [
         {
           "sku": "100200931613",
-          "label": "白色 · 单头"
+          "label": "冰瓷白 · 45W 单头",
+          "spec": {
+            "model": "CQ23",
+            "input": "100–240V",
+            "protocol": "PD"
+          }
         },
         {
           "sku": "100200931615",
-          "label": "白色 · 1.2m 套装"
+          "label": "冰瓷白 · 45W + 1m 冰透线",
+          "spec": {
+            "model": "CQ23",
+            "input": "100–240V",
+            "protocol": "PD"
+          }
         },
         {
           "sku": "100265724340",
-          "label": "白色 · 2m 套装"
+          "label": "冰瓷白 · 45W + 2m 冰透线",
+          "spec": {
+            "model": "CQ23",
+            "input": "100–240V",
+            "protocol": "PD"
+          }
         },
         {
           "sku": "100265724314",
-          "label": "橙色 · 1.2m 套装"
+          "label": "星宇橙 · 45W + 1m 冰透线",
+          "spec": {
+            "model": "CQ23",
+            "input": "100–240V",
+            "protocol": "PD"
+          }
         },
         {
           "sku": "100200931597",
-          "label": "橙色 · 单头"
+          "label": "星宇橙 · 45W 单头",
+          "spec": {
+            "model": "CQ23",
+            "input": "100–240V",
+            "protocol": "PD"
+          }
         }
       ],
       "image": "https://img30.360buyimg.com/n5/jfs/t1/514891/4/9717/86226/6aa0f312F6a225b40/008332032002c6eb.png",
@@ -444,27 +708,57 @@ const accessoryCatalog = {
       "variants": [
         {
           "sku": "100306920937",
-          "label": "冰川蓝 · 款式见京东"
+          "label": "冰川蓝 · 60W 单头",
+          "spec": {
+            "model": "CQ23",
+            "input": "100–240V",
+            "protocol": "PD"
+          }
         },
         {
           "sku": "100398896676",
-          "label": "冰川蓝 · 款式见京东"
+          "label": "冰川蓝 · 60W + 1m 冰透线",
+          "spec": {
+            "model": "CQ23",
+            "input": "100–240V",
+            "protocol": "PD"
+          }
         },
         {
           "sku": "100398896610",
-          "label": "勃艮第红 · 款式见京东"
+          "label": "勃艮第红 · 60W 单头",
+          "spec": {
+            "model": "CQ23",
+            "input": "100–240V",
+            "protocol": "PD"
+          }
         },
         {
           "sku": "100306920935",
-          "label": "勃艮第红 · 款式见京东"
+          "label": "勃艮第红 · 60W + 1m 冰透线",
+          "spec": {
+            "model": "CQ23",
+            "input": "100–240V",
+            "protocol": "PD"
+          }
         },
         {
           "sku": "100316349103",
-          "label": "标 60W · 款式见京东"
+          "label": "冰瓷白 · 60W 单头",
+          "spec": {
+            "model": "CQ23",
+            "input": "100–240V",
+            "protocol": "PD"
+          }
         },
         {
           "sku": "100412144056",
-          "label": "标 60W · 款式见京东"
+          "label": "冰瓷白 · 60W + 1m 冰透线",
+          "spec": {
+            "model": "CQ23",
+            "input": "100–240V",
+            "protocol": "PD"
+          }
         }
       ],
       "image": null,
@@ -480,15 +774,27 @@ const accessoryCatalog = {
         "多口",
         "67W"
       ],
-      "details": "三口版。多设备同时充电按对应组合分配，套装标注 1.68 米线。",
+      "details": "三口版。多设备同时充电按对应组合分配，SKU 100315524733 的京东当前选项为 1.2 米双 C 线套装。",
       "variants": [
         {
           "sku": "100410358554",
-          "label": "银灰色 · 单头"
+          "label": "流光银 · 67W 三口单头",
+          "spec": {
+            "model": "CQ31",
+            "input": "100–240V",
+            "protocol": "PD",
+            "output": "20V / 2.25A"
+          }
         },
         {
           "sku": "100315524733",
-          "label": "银灰色 · 1.68m 套装"
+          "label": "流光银 · 1.2m 双 C 线套装",
+          "spec": {
+            "model": "CQ31",
+            "input": "100–240V",
+            "protocol": "PD",
+            "output": "20V / 2.25A"
+          }
         }
       ],
       "image": "https://img30.360buyimg.com/n5/jfs/t1/537253/37/14243/2299558/6ad0b153Fb988e336/00835dc5dcd1976e.png",
@@ -509,19 +815,44 @@ const accessoryCatalog = {
       "variants": [
         {
           "sku": "100281331952",
-          "label": "黑色 · 单头"
+          "label": "暗夜黑 · 100W 单头",
+          "spec": {
+            "model": "CQ23A",
+            "input": "110–240V",
+            "protocol": "PD",
+            "output": "20V / 5A"
+          }
         },
         {
           "sku": "100211365179",
-          "label": "黑色 · 1.2m 套装"
+          "label": "黑色 · 1.2m 套装",
+          "spec": {
+            "model": "CQ23A",
+            "input": "110–240V",
+            "protocol": "PD",
+            "output": "20V / 5A",
+            "detailStatus": "当前选项待核"
+          }
         },
         {
           "sku": "100281331936",
-          "label": "白色 · 1.2m 套装"
+          "label": "珠光白 · 100W + 1.2m 线",
+          "spec": {
+            "model": "CQ23A",
+            "input": "110–240V",
+            "protocol": "PD",
+            "output": "20V / 5A"
+          }
         },
         {
           "sku": "100281331982",
-          "label": "款式见京东"
+          "label": "珠光白 · 100W 单头",
+          "spec": {
+            "model": "CQ23A",
+            "input": "110–240V",
+            "protocol": "PD",
+            "output": "20V / 5A"
+          }
         }
       ],
       "image": "https://img30.360buyimg.com/n5/jfs/t1/378654/21/11559/275248/694ed2f1Fece798fb/ed45b2ac73875ea8.png",
@@ -530,7 +861,7 @@ const accessoryCatalog = {
     {
       "name": "小冰块 Pro",
       "connection": "单 USB-C",
-      "power": "45W / 60W AVS",
+      "power": "最高 60W 商品规格",
       "tags": [
         "USB-C",
         "45W",
@@ -538,35 +869,78 @@ const accessoryCatalog = {
         "AVS",
         "CQ16"
       ],
-      "details": "白色 45W 和 60W AVS 版按购买 SKU 区分。60W 版套装含 1.68 米线。",
+      "details": "本组京东规格的认证型号均为 CQ16B。多数可读选项标 60W 与 AVS，分单头和 1.68 米套装。",
       "variants": [
         {
           "sku": "100257631055",
-          "label": "白色 · 45W 单头"
+          "label": "冰透白 · 60W 单头",
+          "spec": {
+            "model": "CQ16B",
+            "input": "100–240V",
+            "protocol": "PD",
+            "output": "20V / 3A"
+          }
         },
         {
           "sku": "100306911233",
-          "label": "冰川蓝 · 60W 单头"
+          "label": "冰川蓝 · 60W 单头",
+          "spec": {
+            "model": "CQ16B",
+            "input": "100–240V",
+            "protocol": "PD",
+            "output": "20V / 3A"
+          }
         },
         {
           "sku": "100398884524",
-          "label": "冰川蓝 · 60W 套装"
+          "label": "冰川蓝 · 60W + 1.68m 双 C 线",
+          "spec": {
+            "model": "CQ16B",
+            "input": "100–240V",
+            "protocol": "PD",
+            "output": "20V / 3A"
+          }
         },
         {
           "sku": "100398884478",
-          "label": "勃艮第红 · 60W 套装"
+          "label": "勃艮第红 · 60W + 1.68m 线",
+          "spec": {
+            "model": "CQ16B",
+            "input": "100–240V",
+            "protocol": "PD",
+            "output": "20V / 3A"
+          }
         },
         {
           "sku": "100436434922",
-          "label": "标 60W · 套装"
+          "label": "勃艮第红 · 60W 单头",
+          "spec": {
+            "model": "CQ16B",
+            "input": "100–240V",
+            "protocol": "PD",
+            "output": "20V / 3A"
+          }
         },
         {
           "sku": "100453320862",
-          "label": "标 60W · 套装"
+          "label": "冰透白 · 60W + 1.68m 双 C 线",
+          "spec": {
+            "model": "CQ16B",
+            "input": "100–240V",
+            "protocol": "PD",
+            "output": "20V / 3A"
+          }
         },
         {
           "sku": "100257631053",
-          "label": "标题标 60W · 规格见京东"
+          "label": "标题标 60W · 规格见京东",
+          "spec": {
+            "model": "CQ16B",
+            "input": "100–240V",
+            "protocol": "PD",
+            "output": "20V / 3A",
+            "detailStatus": "当前选项待核"
+          }
         }
       ],
       "image": "https://img30.360buyimg.com/n5/jfs/t1/572534/26/10182/190101/6afbcdcfF979cb52d/00835a05a0bce7e3.jpg",
@@ -587,11 +961,22 @@ const accessoryCatalog = {
       "variants": [
         {
           "sku": "100394964564",
-          "label": "白色"
+          "label": "怦怦白 · 45W · 100cm 伸缩线",
+          "spec": {
+            "model": "CQ29A",
+            "input": "100–240V",
+            "protocol": "PD"
+          }
         },
         {
           "sku": "100394964538",
-          "label": "焕新紫"
+          "label": "勃艮第红 · 45W · 100cm 伸缩线",
+          "spec": {
+            "model": "CQ29A",
+            "input": "100–240V",
+            "protocol": "PD",
+            "output": "20V / 3A"
+          }
         }
       ],
       "image": "https://img30.360buyimg.com/n5/jfs/t1/595052/25/351/350896/6b055abdFe497da50/08ee4e64e6166a7c.jpg",
@@ -611,7 +996,13 @@ const accessoryCatalog = {
       "variants": [
         {
           "sku": "100278330610",
-          "label": "白色"
+          "label": "星光白 · 自带伸缩线",
+          "spec": {
+            "model": "CQ4",
+            "input": "100–240V",
+            "protocol": "PD",
+            "output": "20V / 3A"
+          }
         }
       ],
       "image": "https://img30.360buyimg.com/n5/jfs/t1/465101/9/18259/103375/6a461e25Fcec150ea/00834e64e65fa620.png",
@@ -632,15 +1023,31 @@ const accessoryCatalog = {
       "variants": [
         {
           "sku": "100336135050",
-          "label": "白色"
+          "label": "闪闪白 · 45W 二合一",
+          "spec": {
+            "model": "CQ22",
+            "input": "100–240V",
+            "protocol": "PD"
+          }
         },
         {
           "sku": "100251906231",
-          "label": "银色"
+          "label": "皎皎银 · 45W 二合一",
+          "spec": {
+            "model": "CQ22",
+            "input": "100–240V",
+            "protocol": "PD"
+          }
         },
         {
           "sku": "100251906249",
-          "label": "翩翩粉"
+          "label": "翩翩粉",
+          "spec": {
+            "model": "CQ22",
+            "input": "100–240V",
+            "protocol": "PD",
+            "detailStatus": "当前选项待核"
+          }
         }
       ],
       "image": "https://img30.360buyimg.com/n5/jfs/t1/455839/4/4687/84976/6a2b7d89F0eede138/0083320320b7fd6a.png",
@@ -661,23 +1068,49 @@ const accessoryCatalog = {
       "variants": [
         {
           "sku": "100365313200",
-          "label": "屏显款"
+          "label": "机灵白 · 60W 屏显单头",
+          "spec": {
+            "model": "CQ34",
+            "input": "100–240V",
+            "protocol": "PD"
+          }
         },
         {
           "sku": "100303727299",
-          "label": "元气黄"
+          "label": "元气黄 · 60W 屏显单头",
+          "spec": {
+            "model": "CQ34",
+            "input": "100–240V",
+            "protocol": "PD"
+          }
         },
         {
           "sku": "100399454174",
-          "label": "拽拽紫"
+          "label": "拽拽紫 · 60W 屏显单头",
+          "spec": {
+            "model": "CQ34",
+            "input": "100–240V",
+            "protocol": "PD"
+          }
         },
         {
           "sku": "100428119190",
-          "label": "飒飒蓝"
+          "label": "飒飒蓝 · 60W 屏显单头",
+          "spec": {
+            "model": "CQ34",
+            "input": "100–240V",
+            "protocol": "PD"
+          }
         },
         {
           "sku": "100303727365",
-          "label": "酷酷黑 · 标 45W"
+          "label": "酷酷黑 · 屏显单头",
+          "spec": {
+            "model": "CQ34",
+            "input": "100–240V",
+            "protocol": "PD",
+            "output": "20V / 3A"
+          }
         }
       ],
       "image": "https://img30.360buyimg.com/n5/jfs/t1/582917/39/15075/210403/6b06835fF9d813314/00834e64e6074cb7.jpg",
@@ -696,11 +1129,23 @@ const accessoryCatalog = {
       "variants": [
         {
           "sku": "100314798137",
-          "label": "款式见京东"
+          "label": "勃艮第红 · 60W + 1.68m 线",
+          "spec": {
+            "model": "CQ35",
+            "input": "100–240V",
+            "protocol": "PD",
+            "output": "15V / 3A"
+          }
         },
         {
           "sku": "100409818072",
-          "label": "款式见京东"
+          "label": "勃艮第红 · 60W 单头",
+          "spec": {
+            "model": "CQ35",
+            "input": "100–240V",
+            "protocol": "PD",
+            "output": "15V / 3A"
+          }
         }
       ],
       "image": null,
@@ -719,25 +1164,40 @@ const accessoryCatalog = {
       "variants": [
         {
           "sku": "100254238184",
-          "label": "2m 套装"
+          "label": "2m 套装",
+          "spec": {
+            "model": "CQ8A",
+            "input": "100–240V",
+            "protocol": "PD",
+            "output": "15V / 2A",
+            "detailStatus": "当前选项待核"
+          }
         }
       ],
       "image": null,
       "note": ""
     },
     {
-      "name": "小冰块 Pro 35W",
+      "name": "充电器旧商品名与型号待核",
       "connection": "端口按选项",
-      "power": "35W 商品标示",
+      "power": "按实物型号核对",
       "tags": [
-        "35W",
-        "小冰块pro"
+        "SKU 需核",
+        "CQ36"
       ],
-      "details": "35W 款与 45W 和 60W AVS 款的端口档位分别核对。",
+      "details": "京东规格参数列 CQ36，与商品旧名的 35W 字样有关联冲突。请按所购铭牌及实际下单版本确认功率及认证编号。",
       "variants": [
         {
           "sku": "100142956512",
-          "label": "白色"
+          "label": "历史链接 · 核对所购版本",
+          "spec": {
+            "model": "CQ36",
+            "input": "100–240V",
+            "protocol": "PD",
+            "output": "20V / 3A",
+            "detailStatus": "当前选项待核",
+            "certificateConflict": true
+          }
         }
       ],
       "image": null,
@@ -756,7 +1216,14 @@ const accessoryCatalog = {
       "variants": [
         {
           "sku": "100147767228",
-          "label": "款式见京东"
+          "label": "款式见京东",
+          "spec": {
+            "model": "CQ13",
+            "input": "100–240V",
+            "protocol": "PD",
+            "output": "15V / 3A",
+            "detailStatus": "当前选项待核"
+          }
         }
       ],
       "image": null,
@@ -773,11 +1240,16 @@ const accessoryCatalog = {
         "桌面充电站",
         "伸缩线"
       ],
-      "details": "桌面多设备供电产品。端口最高值与同时总功率各按对应档位核对。",
+      "details": "京东选项列 150W 和双 1 米伸缩快充线；端口最高值与同时总功率各按对应档位核对。",
       "variants": [
         {
           "sku": "100439383274",
-          "label": "款式见京东"
+          "label": "升级 AC 插口 · 双 1m 伸缩线",
+          "spec": {
+            "model": "CU5",
+            "input": "100–240V",
+            "protocol": "AVS"
+          }
         }
       ],
       "image": null,

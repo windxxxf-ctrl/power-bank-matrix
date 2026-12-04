@@ -1,0 +1,619 @@
+const certificationCatalog = [
+  {
+    "category": "powerbank",
+    "model": "PB30",
+    "name": "小冰充挂饰充电宝",
+    "variants": [
+      {
+        "sku": "100320715494"
+      },
+      {
+        "sku": "100319615332"
+      },
+      {
+        "sku": "100319615346"
+      }
+    ],
+    "number": "",
+    "evidence": "整机证书编号待核"
+  },
+  {
+    "category": "powerbank",
+    "model": "PB8",
+    "name": "小云宝自带线 20000mAh",
+    "variants": [
+      {
+        "sku": "100142226014"
+      }
+    ],
+    "number": "",
+    "evidence": "整机证书编号待核"
+  },
+  {
+    "category": "powerbank",
+    "model": "PB20",
+    "name": "小云宝磁吸双线 10000mAh",
+    "variants": [
+      {
+        "sku": "100196294116"
+      },
+      {
+        "sku": "100154642965"
+      }
+    ],
+    "number": "2025180914066235",
+    "evidence": "证书原件",
+    "issued": "",
+    "expires": "",
+    "standard": "",
+    "publicSource": ""
+  },
+  {
+    "category": "powerbank",
+    "model": "PB20C",
+    "name": "小云宝双线 20000mAh",
+    "variants": [
+      {
+        "sku": "100309827280"
+      }
+    ],
+    "number": "2025180914076796",
+    "evidence": "证书原件",
+    "issued": "",
+    "expires": "",
+    "standard": "",
+    "publicSource": ""
+  },
+  {
+    "category": "powerbank",
+    "model": "PB27A",
+    "name": "小云宝 Pro 5000mAh",
+    "variants": [
+      {
+        "sku": "100427483964"
+      }
+    ],
+    "number": "2026010914887297",
+    "evidence": "证书原件",
+    "issued": "",
+    "expires": "",
+    "standard": "",
+    "publicSource": ""
+  },
+  {
+    "category": "powerbank",
+    "model": "PB28",
+    "name": "小云宝 Pro 10000mAh",
+    "variants": [
+      {
+        "sku": "100355126974"
+      },
+      {
+        "sku": "100355126996"
+      },
+      {
+        "sku": "100326556163"
+      }
+    ],
+    "number": "",
+    "evidence": "整机证书编号待核"
+  },
+  {
+    "category": "powerbank",
+    "model": "PB32",
+    "name": "小冰条",
+    "variants": [
+      {
+        "sku": "100291129077"
+      },
+      {
+        "sku": "100379547160"
+      }
+    ],
+    "number": "2026010914868879",
+    "evidence": "证书原件",
+    "issued": "",
+    "expires": "",
+    "standard": "",
+    "publicSource": ""
+  },
+  {
+    "category": "powerbank",
+    "model": "PB37",
+    "name": "穿戴随心充",
+    "variants": [
+      {
+        "sku": "100319891965"
+      }
+    ],
+    "number": "",
+    "evidence": "整机证书编号待核"
+  },
+  {
+    "category": "powerbank",
+    "model": "PB19D",
+    "name": "小方块 20000mAh 双线",
+    "variants": [
+      {
+        "sku": "100319076081"
+      }
+    ],
+    "number": "",
+    "evidence": "整机证书编号待核"
+  },
+  {
+    "category": "powerbank",
+    "model": "PB19B",
+    "name": "小方块双线",
+    "variants": [
+      {
+        "sku": "100416237272"
+      }
+    ],
+    "number": "2025010914817384",
+    "evidence": "证书原件",
+    "issued": "",
+    "expires": "",
+    "standard": "",
+    "publicSource": ""
+  },
+  {
+    "category": "powerbank",
+    "model": "PB31",
+    "name": "Cube 挂包",
+    "variants": [
+      {
+        "sku": "100422050064"
+      },
+      {
+        "sku": "100342085609"
+      }
+    ],
+    "number": "2026010914887150",
+    "evidence": "CQC 结果页截图",
+    "issued": "2026-08-07",
+    "expires": "2031-05-28",
+    "standard": "GB 47372-2026",
+    "publicSource": "https://www.chongdiantou.com/archives/1786956273454.html"
+  },
+  {
+    "category": "powerbank",
+    "model": "PB33",
+    "name": "Flow 小云朵三合一",
+    "variants": [
+      {
+        "sku": "100342101915"
+      },
+      {
+        "sku": "100438578254"
+      },
+      {
+        "sku": "100342101937"
+      }
+    ],
+    "number": "2026010914892655",
+    "evidence": "证书正本及型号附页",
+    "issued": "",
+    "expires": "",
+    "standard": "GB 47372-2026",
+    "publicSource": ""
+  },
+  {
+    "category": "powerbank",
+    "model": "PB50",
+    "name": "小贝壳 Pro",
+    "variants": [
+      {
+        "sku": "100337855697"
+      },
+      {
+        "sku": "100337855695"
+      },
+      {
+        "sku": "100337855661"
+      }
+    ],
+    "number": "2026010914889090",
+    "evidence": "证书原件",
+    "issued": "2026-08-19",
+    "expires": "2031-06-15",
+    "standard": "GB 47372-2026",
+    "publicSource": ""
+  },
+  {
+    "category": "powerbank",
+    "model": "PB20E",
+    "name": "小云宝磁吸单线",
+    "variants": [
+      {
+        "sku": "100434659796"
+      },
+      {
+        "sku": "100331356349"
+      }
+    ],
+    "number": "2026010914891593",
+    "evidence": "证书原件",
+    "issued": "2026-08-28",
+    "expires": "2031-05-28",
+    "standard": "GB 47372-2026",
+    "publicSource": ""
+  },
+  {
+    "category": "powerbank",
+    "model": "PB4E",
+    "name": "小云宝磁吸新国标款",
+    "variants": [
+      {
+        "sku": "100345192369"
+      },
+      {
+        "sku": "100456423556"
+      }
+    ],
+    "number": "2026010914884331",
+    "evidence": "证书原件",
+    "issued": "",
+    "expires": "",
+    "standard": "GB 47372-2026",
+    "publicSource": ""
+  },
+  {
+    "category": "charger",
+    "model": "CQ36",
+    "name": "小冰充 Ultra（屏显）",
+    "variants": [
+      {
+        "sku": "100396380744",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100304907245",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100326424101",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100398871264",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100398871282",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100304907209",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100142956512",
+        "verifyVariant": true
+      }
+    ],
+    "number": "",
+    "evidence": "整机证书编号待核"
+  },
+  {
+    "category": "charger",
+    "model": "CQ23D",
+    "name": "小冰充 Lite",
+    "variants": [
+      {
+        "sku": "100235941541",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100235942025",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100306904577",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100306904593",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100398876028",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100306904555",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100314853222",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100326418342",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100244619163",
+        "verifyVariant": false
+      }
+    ],
+    "number": "",
+    "evidence": "整机证书编号待核"
+  },
+  {
+    "category": "charger",
+    "model": "CQ23",
+    "name": "小冰充 Turbo-X / 小冰充 AVS 版",
+    "variants": [
+      {
+        "sku": "100200931613",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100200931615",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100265724340",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100265724314",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100200931597",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100306920937",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100398896676",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100398896610",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100306920935",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100316349103",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100412144056",
+        "verifyVariant": false
+      }
+    ],
+    "number": "",
+    "evidence": "整机证书编号待核"
+  },
+  {
+    "category": "charger",
+    "model": "CQ31",
+    "name": "小冰充 Duo",
+    "variants": [
+      {
+        "sku": "100410358554",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100315524733",
+        "verifyVariant": false
+      }
+    ],
+    "number": "",
+    "evidence": "整机证书编号待核"
+  },
+  {
+    "category": "charger",
+    "model": "CQ23A",
+    "name": "小冰充 100W",
+    "variants": [
+      {
+        "sku": "100281331952",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100211365179",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100281331936",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100281331982",
+        "verifyVariant": false
+      }
+    ],
+    "number": "",
+    "evidence": "整机证书编号待核"
+  },
+  {
+    "category": "charger",
+    "model": "CQ16B",
+    "name": "小冰块 Pro",
+    "variants": [
+      {
+        "sku": "100257631055",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100306911233",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100398884524",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100398884478",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100436434922",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100453320862",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100257631053",
+        "verifyVariant": false
+      }
+    ],
+    "number": "",
+    "evidence": "整机证书编号待核"
+  },
+  {
+    "category": "charger",
+    "model": "CQ29A",
+    "name": "YOGA（二代）",
+    "variants": [
+      {
+        "sku": "100394964564",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100394964538",
+        "verifyVariant": false
+      }
+    ],
+    "number": "",
+    "evidence": "整机证书编号待核"
+  },
+  {
+    "category": "charger",
+    "model": "CQ4",
+    "name": "YOGA（40W）",
+    "variants": [
+      {
+        "sku": "100278330610",
+        "verifyVariant": false
+      }
+    ],
+    "number": "",
+    "evidence": "整机证书编号待核"
+  },
+  {
+    "category": "charger",
+    "model": "CQ22",
+    "name": "大眼仔二合一（小 e）",
+    "variants": [
+      {
+        "sku": "100336135050",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100251906231",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100251906249",
+        "verifyVariant": false
+      }
+    ],
+    "number": "",
+    "evidence": "整机证书编号待核"
+  },
+  {
+    "category": "charger",
+    "model": "CQ34",
+    "name": "大眼仔屏显",
+    "variants": [
+      {
+        "sku": "100365313200",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100303727299",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100399454174",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100428119190",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100303727365",
+        "verifyVariant": false
+      }
+    ],
+    "number": "2026010907864118",
+    "evidence": "公开证书原件",
+    "issued": "2026-04-30",
+    "expires": "2031-03-23",
+    "standard": "GB 4943.1-2022",
+    "publicSource": "https://www.chongdiantou.com/archives/1793668717273.html"
+  },
+  {
+    "category": "charger",
+    "model": "CQ35",
+    "name": "小冰块 X",
+    "variants": [
+      {
+        "sku": "100314798137",
+        "verifyVariant": false
+      },
+      {
+        "sku": "100409818072",
+        "verifyVariant": false
+      }
+    ],
+    "number": "2026010907865746",
+    "evidence": "CQC 结果页截图",
+    "issued": "2026-08-19",
+    "expires": "2031-03-02",
+    "standard": "GB 4943.1-2022",
+    "publicSource": "https://www.chongdiantou.com/archives/1796209713736.html"
+  },
+  {
+    "category": "charger",
+    "model": "CQ8A",
+    "name": "小冰块 Lite",
+    "variants": [
+      {
+        "sku": "100254238184",
+        "verifyVariant": false
+      }
+    ],
+    "number": "",
+    "evidence": "整机证书编号待核"
+  },
+  {
+    "category": "charger",
+    "model": "CQ13",
+    "name": "小冰芯 Turbo",
+    "variants": [
+      {
+        "sku": "100147767228",
+        "verifyVariant": false
+      }
+    ],
+    "number": "",
+    "evidence": "整机证书编号待核"
+  },
+  {
+    "category": "charger",
+    "model": "CU5",
+    "name": "小云团 MAX 桌面充电站",
+    "variants": [
+      {
+        "sku": "100439383274",
+        "verifyVariant": false
+      }
+    ],
+    "number": "",
+    "evidence": "整机证书编号待核"
+  }
+];

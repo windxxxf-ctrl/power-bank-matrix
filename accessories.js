@@ -55,6 +55,14 @@ function card(row, matchingVariants) {
     link.target = '_blank';
     link.rel = 'noopener noreferrer';
     item.append(link, element('span', variant.sku, 'sku'));
+    const spec = variant.spec;
+    if (spec) {
+      const cert = !isCable && !spec.certificateConflict && certificationCatalog.find(record => record.category === 'charger' && record.model === spec.model);
+      const parts = isCable
+        ? [spec.kind, spec.material, spec.interface, spec.current, spec.chargerIncluded === false && '选项不含充电头', spec.detailStatus]
+        : [spec.model && `认证型号 ${spec.model}`, spec.input && `商品输入栏 ${spec.input}`, spec.output && `商品输出栏 ${spec.output}`, spec.protocol && `商品协议栏 ${spec.protocol}`, spec.certificateConflict ? '商品名与型号待核' : cert?.number ? `整机 CCC ${cert.number}` : '整机 CCC 编号待核', spec.detailStatus];
+      item.append(element('span', parts.filter(Boolean).join(' · '), 'variant-spec'));
+    }
     list.append(item);
   }
   details.append(summary, list);
@@ -69,10 +77,16 @@ function render() {
   const cards = [];
   for (const row of rows) {
     if (selectedConnector && !row.tags.includes(selectedConnector)) continue;
-    const common = [row.name, row.connection, row.power, ...row.tags].join(' ').toLowerCase();
+    const lengthTerm = /^\d+(?:\.\d+)?(?:cm|m|米)$/;
+    const generalTags = row.tags.filter(tag => !lengthTerm.test(tag.toLowerCase()));
+    const common = [row.name, row.connection, row.power, ...generalTags].join(' ').toLowerCase();
     const matchingVariants = row.variants.filter(variant => {
-      const searchable = `${common} ${variant.label} ${variant.sku}`.toLowerCase();
-      return terms.every(term => searchable.includes(term));
+      const searchable = `${common} ${variant.label} ${variant.sku} ${variant.spec?.model || ''}`.toLowerCase();
+      const lengths = (variant.label.toLowerCase().match(/\d+(?:\.\d+)?\s*(?:cm|m|米)/g) || [])
+        .map(length => length.replace(/\s/g, '').replace('米', 'm'));
+      return terms.every(term => lengthTerm.test(term)
+        ? lengths.includes(term.replace('米', 'm'))
+        : searchable.includes(term));
     });
     if (!matchingVariants.length) continue;
     skuCount += matchingVariants.length;
