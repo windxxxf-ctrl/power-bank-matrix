@@ -1,0 +1,473 @@
+const accessoryCatalog = {
+  "cables": [
+    {
+      "name": "小冰线",
+      "connection": "USB-C → USB-C",
+      "power": "60W",
+      "tags": [
+        "USB-C",
+        "60W",
+        "1.2m",
+        "2m",
+        "小冰线 V4.0"
+      ],
+      "details": "双 USB-C 版标示 20V⎓3A。给 USB-C 手机、平板、充电宝充电时，实际功率取决于两端的快充档。",
+      "variants": [
+        {
+          "sku": "100424588460",
+          "label": "勃艮第红 · 1.2m"
+        },
+        {
+          "sku": "100324977533",
+          "label": "勃艮第红 · 2m"
+        },
+        {
+          "sku": "100355706046",
+          "label": "白色"
+        },
+        {
+          "sku": "100355706020",
+          "label": "白色 · 另一规格"
+        }
+      ],
+      "image": "https://img30.360buyimg.com/n5/jfs/t1/550643/22/8410/2903046/6ae462deF5dff1eb8/008366c66c415157.png",
+      "note": "两条白色链接的线长请按选中规格核对。"
+    },
+    {
+      "name": "小冰线 Lite",
+      "connection": "USB-C → USB-C",
+      "power": "60W",
+      "tags": [
+        "USB-C",
+        "60W",
+        "小冰线lite"
+      ],
+      "details": "双 USB-C 低温快充款。USB-C 手机或平板能否快充取决于充电器和设备支持的协议。",
+      "variants": [
+        {
+          "sku": "100264530373",
+          "label": "白色"
+        },
+        {
+          "sku": "100264530391",
+          "label": "白色 · 另一规格"
+        }
+      ],
+      "image": "https://img30.360buyimg.com/n5/jfs/t1/589546/21/6840/179826/6b0698d4Fc02a42c2/008346546583b219.jpg",
+      "note": "白色有不同规格，线长以下单页选项为准。"
+    },
+    {
+      "name": "冰透线（悦芯 Lite）",
+      "connection": "USB-C → USB-C",
+      "power": "60W",
+      "tags": [
+        "USB-C",
+        "60W",
+        "1.2m",
+        "2m",
+        "悦芯lite",
+        "冰头线"
+      ],
+      "details": "双 USB-C 版。1.2 米适合日常随身，2 米适合床边或桌面远端。",
+      "variants": [
+        {
+          "sku": "100205442511",
+          "label": "白色"
+        },
+        {
+          "sku": "100330711523",
+          "label": "冰川蓝 · 1.2m"
+        },
+        {
+          "sku": "100433694024",
+          "label": "勃艮第红 · 1.2m"
+        },
+        {
+          "sku": "100331322183",
+          "label": "银白色 · 2m"
+        }
+      ],
+      "image": "https://img30.360buyimg.com/n5/jfs/t1/555453/21/5255/294227/6ae49fddF3f46598e/0083465465ded1c1.png",
+      "note": ""
+    },
+    {
+      "name": "冰透线（Lightning 版）",
+      "connection": "USB-C → Lightning",
+      "power": "按设备协商",
+      "tags": [
+        "Lightning",
+        "悦芯lite",
+        "冰头线",
+        "苹果旧机"
+      ],
+      "details": "USB-C 充电器接 Lightning 设备。按手机实际接口选，适用于采用 Lightning 接口的 iPhone。",
+      "variants": [
+        {
+          "sku": "100272481692",
+          "label": "白色"
+        }
+      ],
+      "image": "https://img30.360buyimg.com/n5/jfs/t1/555453/21/5255/294227/6ae49fddF3f46598e/0083465465ded1c1.png",
+      "note": "京东同系列标题混用 60W，Lightning 版功率与线长按具体规格核对。"
+    },
+    {
+      "name": "小晶线",
+      "connection": "USB-C → USB-C",
+      "power": "60W",
+      "tags": [
+        "USB-C",
+        "60W",
+        "20V/3A"
+      ],
+      "details": "双 USB-C，标示 20V⎓3A。线长和传输规格以下单页为准。",
+      "variants": [
+        {
+          "sku": "100424348042",
+          "label": "白色"
+        }
+      ],
+      "image": null,
+      "note": ""
+    },
+    {
+      "name": "斑斓线（双 USB-C）",
+      "connection": "USB-C → USB-C",
+      "power": "60W",
+      "tags": [
+        "USB-C",
+        "60W",
+        "编织",
+        "尾货"
+      ],
+      "details": "京东同 SKU 标示 PD 60W，地区供货以下单页为准。",
+      "variants": [
+        {
+          "sku": "100227286932",
+          "label": "白色"
+        }
+      ],
+      "image": "https://img30.360buyimg.com/n5/jfs/t1/567817/13/2472/305367/6ae4cadbF3da8194c/00832582587dcfb7.png",
+      "note": ""
+    }
+  ],
+  "chargers": [
+    {
+      "name": "小冰充 Ultra（屏显）",
+      "connection": "单 USB-C",
+      "power": "60W 最高",
+      "tags": [
+        "USB-C",
+        "60W",
+        "AVS",
+        "屏显",
+        "CQ36"
+      ],
+      "details": "京东商品页标示屏显和 AVS，最高档须手机、线材和充电器同时支持。单头与套装按 SKU 区分。",
+      "variants": [
+        {
+          "sku": "100396380744",
+          "label": "冰川蓝 · 单头"
+        },
+        {
+          "sku": "100304907245",
+          "label": "勃艮第红 · 单头"
+        },
+        {
+          "sku": "100326424101",
+          "label": "勃艮第红 · 1.2m 套装"
+        }
+      ],
+      "image": "https://img30.360buyimg.com/n5/jfs/t1/557079/24/10697/2876605/6af1644bFd9706f10/00835dc5dcac6c21.png",
+      "note": "包装或旧规格可能出现 45W，按所购 SKU 铭牌与端口档位核对。"
+    },
+    {
+      "name": "小冰充 Lite",
+      "connection": "单 USB-C",
+      "power": "45W / 部分页面标峰值 60W",
+      "tags": [
+        "USB-C",
+        "45W",
+        "60W",
+        "AVS",
+        "CQ23D"
+      ],
+      "details": "同系列的额定、最大或协议档位可能不同。白色、蓝色、红色分别有单头和套装。",
+      "variants": [
+        {
+          "sku": "100235941541",
+          "label": "白色 · 单头"
+        },
+        {
+          "sku": "100235942025",
+          "label": "白色 · 1.2m 套装"
+        },
+        {
+          "sku": "100306904577",
+          "label": "冰川蓝 · 单头"
+        },
+        {
+          "sku": "100306904593",
+          "label": "冰川蓝 · 1.2m 套装"
+        },
+        {
+          "sku": "100398876028",
+          "label": "勃艮第红 · 单头"
+        },
+        {
+          "sku": "100306904555",
+          "label": "勃艮第红 · 1.2m 套装"
+        }
+      ],
+      "image": "https://img30.360buyimg.com/n5/jfs/t1/586770/14/641/67666/6af27362F167ba125/0083320320c0bc92.jpg",
+      "note": "当前商品标题和既有型号口径存在差异，需确认实物型号与功率档。"
+    },
+    {
+      "name": "小冰充 Turbo-X",
+      "connection": "单 USB-C",
+      "power": "45W",
+      "tags": [
+        "USB-C",
+        "45W",
+        "PD",
+        "CQ23"
+      ],
+      "details": "面向单设备的折叠插脚款，京东列 PD 快充。",
+      "variants": [
+        {
+          "sku": "100200931613",
+          "label": "白色 · 单头"
+        },
+        {
+          "sku": "100200931615",
+          "label": "白色 · 1.2m 套装"
+        }
+      ],
+      "image": "https://img30.360buyimg.com/n5/jfs/t1/514891/4/9717/86226/6aa0f312F6a225b40/008332032002c6eb.png",
+      "note": ""
+    },
+    {
+      "name": "小冰充 AVS 版",
+      "connection": "单 USB-C",
+      "power": "最高 60W",
+      "tags": [
+        "USB-C",
+        "60W",
+        "45W",
+        "AVS"
+      ],
+      "details": "具体设备走哪一档取决于协议握手。套装长度按选中 SKU 核对。",
+      "variants": [
+        {
+          "sku": "100306920937",
+          "label": "冰川蓝 · 款式见京东"
+        },
+        {
+          "sku": "100398896676",
+          "label": "冰川蓝 · 款式见京东"
+        },
+        {
+          "sku": "100398896610",
+          "label": "勃艮第红 · 款式见京东"
+        },
+        {
+          "sku": "100306920935",
+          "label": "勃艮第红 · 款式见京东"
+        }
+      ],
+      "image": null,
+      "note": ""
+    },
+    {
+      "name": "小冰充 Duo",
+      "connection": "2× USB-C + USB-A",
+      "power": "67W 最高",
+      "tags": [
+        "USB-C",
+        "USB-A",
+        "多口",
+        "67W"
+      ],
+      "details": "三口版。多设备同时充电按对应组合分配，套装标注 1.68 米线。",
+      "variants": [
+        {
+          "sku": "100410358554",
+          "label": "银灰色 · 单头"
+        },
+        {
+          "sku": "100315524733",
+          "label": "银灰色 · 1.68m 套装"
+        }
+      ],
+      "image": "https://img30.360buyimg.com/n5/jfs/t1/537253/37/14243/2299558/6ad0b153Fb988e336/00835dc5dcd1976e.png",
+      "note": ""
+    },
+    {
+      "name": "小冰充 100W",
+      "connection": "三口",
+      "power": "100W 最高",
+      "tags": [
+        "USB-C",
+        "多口",
+        "100W",
+        "CQ23A"
+      ],
+      "details": "用于支持相应 USB-C 受电档的设备。三个端口同时连接时按组合分配，使用超过 60W 的 USB PD 档位需配适配的 5A 线材。",
+      "variants": [
+        {
+          "sku": "100281331952",
+          "label": "黑色 · 单头"
+        },
+        {
+          "sku": "100211365179",
+          "label": "黑色 · 1.2m 套装"
+        },
+        {
+          "sku": "100281331936",
+          "label": "白色 · 1.2m 套装"
+        }
+      ],
+      "image": "https://img30.360buyimg.com/n5/jfs/t1/378654/21/11559/275248/694ed2f1Fece798fb/ed45b2ac73875ea8.png",
+      "note": ""
+    },
+    {
+      "name": "小冰块 Pro",
+      "connection": "单 USB-C",
+      "power": "45W / 60W AVS",
+      "tags": [
+        "USB-C",
+        "45W",
+        "60W",
+        "AVS",
+        "CQ16"
+      ],
+      "details": "白色 45W 和 60W AVS 版按购买 SKU 区分。60W 版套装含 1.68 米线。",
+      "variants": [
+        {
+          "sku": "100257631055",
+          "label": "白色 · 45W 单头"
+        },
+        {
+          "sku": "100306911233",
+          "label": "冰川蓝 · 60W 单头"
+        },
+        {
+          "sku": "100398884524",
+          "label": "冰川蓝 · 60W 套装"
+        },
+        {
+          "sku": "100398884478",
+          "label": "勃艮第红 · 60W 套装"
+        }
+      ],
+      "image": "https://img30.360buyimg.com/n5/jfs/t1/572534/26/10182/190101/6afbcdcfF979cb52d/00835a05a0bce7e3.jpg",
+      "note": ""
+    },
+    {
+      "name": "YOGA（二代）",
+      "connection": "自带 USB-C 伸缩线 · A+C 口",
+      "power": "45W 最高",
+      "tags": [
+        "伸缩线",
+        "USB-C",
+        "USB-A",
+        "45W",
+        "CQ29A"
+      ],
+      "details": "同系列有多个功率版本。45W 二代适配 USB-C 设备，连接多台设备时按对应组合分配。",
+      "variants": [
+        {
+          "sku": "100394964564",
+          "label": "白色"
+        },
+        {
+          "sku": "100394964538",
+          "label": "焕新紫"
+        }
+      ],
+      "image": "https://img30.360buyimg.com/n5/jfs/t1/595052/25/351/350896/6b055abdFe497da50/08ee4e64e6166a7c.jpg",
+      "note": ""
+    },
+    {
+      "name": "YOGA（40W）",
+      "connection": "自带 USB-C 伸缩线",
+      "power": "40W 最高",
+      "tags": [
+        "USB-C",
+        "40W",
+        "伸缩线",
+        "CQ4"
+      ],
+      "details": "京东列 40W 自带伸缩线款。看清型号和功率再选。",
+      "variants": [
+        {
+          "sku": "100278330610",
+          "label": "白色"
+        }
+      ],
+      "image": "https://img30.360buyimg.com/n5/jfs/t1/465101/9/18259/103375/6a461e25Fcec150ea/00834e64e65fa620.png",
+      "note": ""
+    },
+    {
+      "name": "大眼仔二合一（小 e）",
+      "connection": "USB-C 有线 · Apple Watch 无线位",
+      "power": "有线最高 45W",
+      "tags": [
+        "USB-C",
+        "45W",
+        "Apple Watch",
+        "CQ22",
+        "二合一"
+      ],
+      "details": "京东标有线快充和 Apple Watch 无线位，手表具体型号与同时充电时的功率按商品页核对。",
+      "variants": [
+        {
+          "sku": "100336135050",
+          "label": "白色"
+        },
+        {
+          "sku": "100251906231",
+          "label": "银色"
+        },
+        {
+          "sku": "100251906249",
+          "label": "另一配色"
+        }
+      ],
+      "image": "https://img30.360buyimg.com/n5/jfs/t1/455839/4/4687/84976/6a2b7d89F0eede138/0083320320b7fd6a.png",
+      "note": ""
+    },
+    {
+      "name": "大眼仔屏显",
+      "connection": "单 USB-C",
+      "power": "45W / 部分页面标最高 60W",
+      "tags": [
+        "USB-C",
+        "45W",
+        "60W",
+        "屏显",
+        "CQ34"
+      ],
+      "details": "屏显款与带 Apple Watch 磁吸充电位的二合一款按商品版本区分。",
+      "variants": [
+        {
+          "sku": "100365313200",
+          "label": "屏显款"
+        },
+        {
+          "sku": "100303727299",
+          "label": "元气黄"
+        },
+        {
+          "sku": "100399454174",
+          "label": "拽拽紫"
+        },
+        {
+          "sku": "100428119190",
+          "label": "飒飒蓝"
+        }
+      ],
+      "image": "https://img30.360buyimg.com/n5/jfs/t1/582917/39/15075/210403/6b06835fF9d813314/00834e64e6074cb7.jpg",
+      "note": "商品标题与不同批次标示有差异，45W/60W 以所购 SKU 和铭牌为准。"
+    }
+  ]
+};

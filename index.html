@@ -9,7 +9,7 @@
     body { margin: 0; min-height: 100dvh; display: grid; grid-template-rows: auto minmax(0, 1fr); height: 100dvh; background: #eaf0f7; color: #172641; font: 15px/1.4 "Microsoft YaHei", system-ui, sans-serif; }
     header { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 26px; padding: 10px 20px; background: #fff; border-bottom: 1px solid #dce5ef; }
     h1 { margin: 0; font-size: 17px; }
-    nav { display: flex; gap: 4px; padding: 3px; border-radius: 10px; background: #edf2f8; }
+    nav { display: flex; flex-wrap: wrap; gap: 4px; padding: 3px; border-radius: 10px; background: #edf2f8; }
     nav a { display: block; border-radius: 7px; padding: 7px 12px; color: #344867; text-decoration: none; font-weight: 600; }
     nav a[aria-current="page"] { color: #fff; background: #203e68; }
     nav a:focus-visible { outline: 2px solid #4173c5; outline-offset: 2px; }
@@ -27,12 +27,16 @@
     <nav aria-label="切换产品矩阵">
       <a href="#future" data-matrix="future" aria-current="page">未来大盘</a>
       <a href="#self" data-matrix="self">自营充电宝</a>
+      <a href="#cables" data-matrix="cables">自营数据线</a>
+      <a href="#chargers" data-matrix="chargers">自营充电器</a>
     </nav>
     <a id="standalone-link" class="standalone-link" href="self-operated.html?v=1a2ff27fff6c" hidden>打开自营独立页</a>
   </header>
   <main>
     <iframe id="future" src="future-matrix.html?v=deb983f8dcea" title="充电宝未来大盘"></iframe>
     <iframe id="self" data-src="self-matrix.html?v=eb8917b51a30" title="自营充电宝" hidden></iframe>
+    <iframe id="cables" data-src="accessories.html?category=cables&amp;v=20261204" title="自营数据线" hidden></iframe>
+    <iframe id="chargers" data-src="accessories.html?category=chargers&amp;v=20261204" title="自营充电器" hidden></iframe>
   </main>
   <script>
     const tabs = [...document.querySelectorAll('[data-matrix]')];
@@ -40,7 +44,7 @@
     let activeFrame;
 
     function showMatrix() {
-      const selected = location.hash === '#self' ? 'self' : 'future';
+      const selected = tabs.find(tab => tab.hash === location.hash)?.dataset.matrix || 'future';
       standaloneLink.hidden = selected !== 'self';
       for (const tab of tabs) {
         const frame = document.getElementById(tab.dataset.matrix);
@@ -58,7 +62,7 @@
 
     window.addEventListener('hashchange', showMatrix);
     document.addEventListener('keydown', event => {
-      if (event.ctrlKey || event.altKey || event.metaKey || !['+', '=', '-', '0'].includes(event.key)) return;
+      if (!['future', 'self'].includes(activeFrame?.id) || event.ctrlKey || event.altKey || event.metaKey || !['+', '=', '-', '0'].includes(event.key)) return;
       event.preventDefault();
       activeFrame?.contentDocument?.dispatchEvent(new KeyboardEvent('keydown', {
         key: event.key,

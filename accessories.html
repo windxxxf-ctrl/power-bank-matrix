@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>图拉斯京东自营配件</title>
+  <style>
+    :root { color-scheme: light; --ink: #172641; --muted: #4d617f; --line: #d5e0ee; --brand: #203e68; }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: #eaf0f7; font: 15px/1.55 "Microsoft YaHei", system-ui, sans-serif; }
+    main { width: min(100% - 36px, 1220px); margin: 24px auto 40px; }
+    h1 { margin: 0 0 3px; font-size: clamp(24px, 4vw, 32px); font-weight: 750; }
+    p { margin: 0; }
+    a { color: #204f86; text-underline-offset: 3px; }
+    .meta { color: var(--muted); }
+    .filters { display: flex; align-items: end; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+    label { display: grid; gap: 4px; font-weight: 650; }
+    label:first-child { flex: 0 1 350px; }
+    input, select { min-width: 0; height: 40px; padding: 6px 12px; border: 1px solid #afc0d6; border-radius: 8px; background: white; color: var(--ink); font: inherit; font-weight: 450; }
+    .count { color: var(--muted); line-height: 40px; }
+    :focus-visible { outline: 2px solid #4173c5; outline-offset: 3px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 355px), 1fr)); gap: 15px; margin-top: 14px; }
+    article { min-width: 0; display: grid; align-content: start; gap: 11px; border: 1px solid var(--line); border-radius: 12px; background: #fff; padding: 16px; }
+    .product { display: flex; gap: 12px; align-items: center; min-height: 75px; }
+    .product img { display: block; flex: 0 0 auto; width: 72px; height: 72px; object-fit: contain; border-radius: 8px; background: #f3f6fa; }
+    .product img[hidden] { display: none; }
+    h2 { font-size: 18px; line-height: 1.3; margin: 0 0 5px; }
+    .connection { color: var(--muted); font-size: 13px; }
+    .power { display: block; color: var(--brand); font-weight: 750; font-size: 14px; }
+    .detail { font-size: 14px; }
+    .note { padding: 7px 9px; border-radius: 6px; background: #f0f4fa; color: #344867; font-size: 13px; }
+    details { border-top: 1px solid var(--line); padding-top: 9px; font-size: 14px; }
+    summary { width: fit-content; color: #234e81; cursor: pointer; font-weight: 650; }
+    ul { margin: 7px 0 0; padding-left: 20px; }
+    li { padding: 2px 0; }
+    .sku { display: inline-block; color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; margin-left: 6px; }
+    .help { margin: 20px 0 0; color: var(--muted); font-size: 13px; }
+    @media (max-width: 535px) {
+      main { width: calc(100% - 24px); margin-top: 17px; }
+      .filters { column-gap: 8px; row-gap: 5px; }
+      label:first-child { flex: 1 1 185px; }
+      .count { flex-basis: 100%; line-height: 1.6; }
+      article { padding: 13px; }
+    }
+  </style>
+  <script defer src="accessory-data.js?v=20261204"></script>
+  <script defer src="accessories.js?v=20261204"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1 id="heading">图拉斯京东自营配件</h1>
+      <p class="meta"><a href="https://mall.jd.com/index-1000431261.html" target="_blank" rel="noopener noreferrer">图拉斯京东自营旗舰店</a> · 核对日期 2026-12-04</p>
+    </header>
+    <div class="filters">
+      <label>搜索型号或规格<input id="search" type="search" placeholder="系列、型号、接口、功率或 SKU" autocomplete="off"></label>
+      <label>按接口筛选<select id="connector"><option value="">全部</option></select></label>
+      <p id="count" class="count" role="status"></p>
+    </div>
+    <section id="products" class="grid" aria-label="自营商品"></section>
+    <p id="empty" hidden>没有匹配的商品，试试其他型号、接口或 SKU。</p>
+    <p id="help" class="help"></p>
+    <noscript>请开启 JavaScript 查看商品矩阵。</noscript>
+  </main>
+</body>
+</html>
