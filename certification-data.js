@@ -558,7 +558,7 @@ const certificationCatalog = [
     ],
     "number": "2024010907618568",
     "evidence": "CQC 官方查询",
-    "status": "已注销（2025-05-22）",
+    "status": "已注销（2025-05-22）；现行有效证书待核",
     "standard": "GB 4943.1-2022",
     "publicSource": "https://webdata.cqccms.com.cn/webdata/query/CCCCerti.do",
     "issued": "2024-04-09",
