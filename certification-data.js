@@ -134,8 +134,23 @@ const certificationCatalog = [
         "sku": "100319891965"
       }
     ],
-    "number": "",
-    "evidence": "整机证书编号待核"
+    "number": "2026180914079614",
+    "evidence": "威凯证书原件及型号附页",
+    "status": "实时状态待核",
+    "standard": "GB 31241-2022 · GB 4943.1-2022",
+    "publicSource": "https://www.cvc.org.cn/certificate",
+    "issued": "2026-01-06",
+    "expires": "2030-11-02",
+    "relatedCertificates": [
+      {
+        "number": "2026010914871620",
+        "evidence": "CQC 官方查询",
+        "status": "已暂停（2026-11-18）",
+        "issued": "2026-07-02",
+        "expires": "2031-02-10",
+        "publicSource": "https://webdata.cqccms.com.cn/webdata/query/CCCCerti.do"
+      }
+    ]
   },
   {
     "category": "powerbank",
@@ -146,8 +161,13 @@ const certificationCatalog = [
         "sku": "100319076081"
       }
     ],
-    "number": "",
-    "evidence": "整机证书编号待核"
+    "number": "2026010914864066",
+    "evidence": "CQC 官方查询",
+    "status": "查询时有效（2026-12-04）",
+    "standard": "GB 31241-2022 · GB 4943.1-2022",
+    "publicSource": "https://webdata.cqccms.com.cn/webdata/query/CCCCerti.do",
+    "issued": "2026-04-29",
+    "expires": "2031-04-28"
   },
   {
     "category": "powerbank",
@@ -300,8 +320,13 @@ const certificationCatalog = [
         "verifyVariant": true
       }
     ],
-    "number": "",
-    "evidence": "整机证书编号待核"
+    "number": "2026010907885975",
+    "evidence": "CQC 官方查询",
+    "status": "查询时有效（2026-12-04）",
+    "standard": "GB 4943.1-2022",
+    "publicSource": "https://webdata.cqccms.com.cn/webdata/query/CCCCerti.do",
+    "issued": "2026-09-15",
+    "expires": "2031-06-17"
   },
   {
     "category": "charger",
@@ -402,8 +427,13 @@ const certificationCatalog = [
         "verifyVariant": false
       }
     ],
-    "number": "",
-    "evidence": "整机证书编号待核"
+    "number": "2025010907799561",
+    "evidence": "CQC 官方查询",
+    "status": "查询时有效（2026-12-04）",
+    "standard": "GB 4943.1-2022",
+    "publicSource": "https://webdata.cqccms.com.cn/webdata/query/CCCCerti.do",
+    "issued": "2025-12-11",
+    "expires": "2030-06-12"
   },
   {
     "category": "charger",
@@ -419,8 +449,13 @@ const certificationCatalog = [
         "verifyVariant": false
       }
     ],
-    "number": "",
-    "evidence": "整机证书编号待核"
+    "number": "2026010907884221",
+    "evidence": "CQC 官方查询",
+    "status": "查询时有效（2026-12-04）",
+    "standard": "GB 4943.1-2022",
+    "publicSource": "https://webdata.cqccms.com.cn/webdata/query/CCCCerti.do",
+    "issued": "2026-07-28",
+    "expires": "2031-01-30"
   },
   {
     "category": "charger",
@@ -444,8 +479,13 @@ const certificationCatalog = [
         "verifyVariant": false
       }
     ],
-    "number": "",
-    "evidence": "整机证书编号待核"
+    "number": "2025010907807450",
+    "evidence": "CQC 官方查询",
+    "status": "查询时有效（2026-12-04）",
+    "standard": "GB 4943.1-2022",
+    "publicSource": "https://webdata.cqccms.com.cn/webdata/query/CCCCerti.do",
+    "issued": "2025-12-11",
+    "expires": "2030-07-10"
   },
   {
     "category": "charger",
@@ -481,8 +521,13 @@ const certificationCatalog = [
         "verifyVariant": false
       }
     ],
-    "number": "",
-    "evidence": "整机证书编号待核"
+    "number": "2025010907833867",
+    "evidence": "CQC 官方查询",
+    "status": "查询时有效（2026-12-04）",
+    "standard": "GB 4943.1-2022",
+    "publicSource": "https://webdata.cqccms.com.cn/webdata/query/CCCCerti.do",
+    "issued": "2026-09-09",
+    "expires": "2030-11-02"
   },
   {
     "category": "charger",
@@ -511,8 +556,13 @@ const certificationCatalog = [
         "verifyVariant": false
       }
     ],
-    "number": "",
-    "evidence": "整机证书编号待核"
+    "number": "2024010907618568",
+    "evidence": "CQC 官方查询",
+    "status": "已注销（2025-05-22）",
+    "standard": "GB 4943.1-2022",
+    "publicSource": "https://webdata.cqccms.com.cn/webdata/query/CCCCerti.do",
+    "issued": "2024-04-09",
+    "expires": "2029-02-18"
   },
   {
     "category": "charger",
@@ -532,8 +582,13 @@ const certificationCatalog = [
         "verifyVariant": false
       }
     ],
-    "number": "",
-    "evidence": "整机证书编号待核"
+    "number": "2025010907792002",
+    "evidence": "CQC 官方查询及型号附页",
+    "status": "查询时有效（2026-12-04）",
+    "standard": "GB 4943.1-2022",
+    "publicSource": "https://www.cqccms.com.cn/cqc/sys.SysUploadedFileCtl.querySysUploadedFile.do?objID=9301f160abe311f16c67fd34f8499a0e",
+    "issued": "2026-09-09",
+    "expires": "2030-05-05"
   },
   {
     "category": "charger",
@@ -599,8 +654,13 @@ const certificationCatalog = [
         "verifyVariant": false
       }
     ],
-    "number": "",
-    "evidence": "整机证书编号待核"
+    "number": "2024010907684314",
+    "evidence": "CQC 官方查询",
+    "status": "查询时有效（2026-12-04）",
+    "standard": "GB 4943.1-2022",
+    "publicSource": "https://webdata.cqccms.com.cn/webdata/query/CCCCerti.do",
+    "issued": "2024-09-02",
+    "expires": "2029-07-17"
   },
   {
     "category": "charger",

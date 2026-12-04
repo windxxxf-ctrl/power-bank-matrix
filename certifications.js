@@ -19,15 +19,28 @@ function externalLink(url, label) {
   return link;
 }
 
+function appendCertificate(cell, entry) {
+  cell.append(textElement('p', entry.number, 'cert-number'));
+  const evidence = [
+    entry.evidence,
+    entry.status,
+    entry.issued && `发证 ${entry.issued}`,
+    entry.expires && `证面至 ${entry.expires}`,
+    entry.standard,
+  ].filter(Boolean);
+  cell.append(textElement('p', evidence.join(' · '), 'evidence'));
+  if (entry.publicSource) cell.append(externalLink(entry.publicSource, '查看证据出处'));
+}
+
 function tableRow(entry) {
   const row = document.createElement('tr');
   const name = textElement('td', entry.name);
   const cert = document.createElement('td');
-  cert.append(textElement('p', entry.number || '整机证书编号待核', entry.number ? 'cert-number' : ''));
   if (entry.number) {
-    const evidence = [entry.evidence, entry.issued && `发证 ${entry.issued}`, entry.expires && `证面至 ${entry.expires}`, entry.standard].filter(Boolean);
-    cert.append(textElement('p', evidence.join(' · '), 'evidence'));
-    if (entry.publicSource) cert.append(externalLink(entry.publicSource, '查看证据出处'));
+    appendCertificate(cert, entry);
+    for (const related of entry.relatedCertificates ?? []) appendCertificate(cert, related);
+  } else {
+    cert.append(textElement('p', '整机证书编号待核'));
   }
   const variantsCell = document.createElement('td');
   const details = document.createElement('details');
@@ -51,7 +64,8 @@ function render() {
   const selected = certificationCatalog.filter(entry => {
     if (category.value && entry.category !== category.value) return false;
     if (status.value && (status.value === 'known') !== Boolean(entry.number)) return false;
-    const searchIndex = [entry.model, entry.name, entry.number, ...entry.variants.map(item => item.sku)].join(' ').toLowerCase();
+    const relatedNumbers = (entry.relatedCertificates ?? []).map(certificate => certificate.number);
+    const searchIndex = [entry.model, entry.name, entry.number, ...relatedNumbers, ...entry.variants.map(item => item.sku)].join(' ').toLowerCase();
     return words.every(word => searchIndex.includes(word));
   });
   const known = selected.filter(entry => entry.number).length;
