@@ -440,7 +440,7 @@ const accessoryCatalog = {
         "45W",
         "AVS"
       ],
-      "details": "具体设备走哪一档取决于协议握手。套装长度按选中 SKU 核对。",
+      "details": "该系列资料列 PD 45W、AVS 60W，实际档位取决于终端、线材以及具体版本。色号和线长按选中 SKU 核对。",
       "variants": [
         {
           "sku": "100306920937",
@@ -496,13 +496,14 @@ const accessoryCatalog = {
     },
     {
       "name": "小冰充 100W",
-      "connection": "三口",
+      "connection": "2× USB-C + USB-A",
       "power": "100W 最高",
       "tags": [
         "USB-C",
         "多口",
         "100W",
-        "CQ23A"
+        "CQ23A",
+        "USB-A"
       ],
       "details": "用于支持相应 USB-C 受电档的设备。三个端口同时连接时按组合分配，使用超过 60W 的 USB PD 档位需配适配的 5A 线材。",
       "variants": [
@@ -582,7 +583,7 @@ const accessoryCatalog = {
         "45W",
         "CQ29A"
       ],
-      "details": "同系列有多个功率版本。45W 二代适配 USB-C 设备，连接多台设备时按对应组合分配。",
+      "details": "CQ29A AVS 版额定 45W，自带 USB-C 伸缩线。单用伸缩线最高 45W、单用 USB-A 口最高 44W，同时用时为 USB-C 27W + USB-A 12W。",
       "variants": [
         {
           "sku": "100394964564",
@@ -627,7 +628,7 @@ const accessoryCatalog = {
         "CQ22",
         "二合一"
       ],
-      "details": "京东标有线快充和 Apple Watch 无线位，手表具体型号与同时充电时的功率按商品页核对。",
+      "details": "CQ22 的 USB-C 单用最高 45W，同时给两台设备充电时，USB-C 最高 27W，Apple Watch 无线位最高 5W。手表快充按支持机型核对。",
       "variants": [
         {
           "sku": "100336135050",
@@ -639,7 +640,7 @@ const accessoryCatalog = {
         },
         {
           "sku": "100251906249",
-          "label": "另一配色"
+          "label": "翩翩粉"
         }
       ],
       "image": "https://img30.360buyimg.com/n5/jfs/t1/455839/4/4687/84976/6a2b7d89F0eede138/0083320320b7fd6a.png",
