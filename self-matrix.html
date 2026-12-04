@@ -60,6 +60,20 @@
 </style>
 
 <style>
+  .card .card-main{flex:1;justify-content:center;gap:3px}
+  .card .card-model,.card .card-power{font-size:11px;line-height:1.22;color:#435c7b}
+  .card .card-price{white-space:nowrap;font-size:14px}
+  .card .card-price.unknown{font-size:11px}
+  .product-detail .docs .doc-missing{color:#546984;font-size:14px;margin:0 0 8px}
+</style>
+
+<style id="standard-badge-style">
+  .standard-badge{position:absolute;top:0;left:0;display:inline-flex;align-items:center;justify-content:center;
+    z-index:3;min-width:21px;height:20px;padding:0 4px;border-radius:8px 0 7px 0;
+    background:#08714b;color:white;font-size:12px;font-weight:800;line-height:1;pointer-events:none}
+</style>
+
+<style>
   body { display: flex; flex-direction: column; min-height: 0; height: 100dvh; }
   body > .toolbar, body > .notice { display: none; }
   body > .viewer { flex: 1; height: auto; min-height: 0; }
@@ -78,7 +92,7 @@
     <figure class="detail-media"><div class="dialog-photo" id="detailPhoto"></div><figcaption id="photoSource"></figcaption><div id="skuPhotos" class="sku-photos" aria-label="SKU 图片和标价"></div></figure>
     <section class="detail-copy">
       <h3>产品参数与对标</h3><dl id="details"></dl>
-      <section class="docs"><h3>文件与文档</h3><div id="docLinks"></div><p class="dialog-note">飞书文档按原有权限开放。</p></section>
+      <section class="docs"><h3>参数文档与商品页</h3><div id="docLinks"></div><p class="dialog-note">飞书文档按原有权限开放。</p></section>
     </section>
   </div>
 </dialog>
@@ -89,9 +103,34 @@ const groups=[{name:'小云宝磁吸双线',width:420},{name:'小云宝 Pro',wid
 const $=id=>document.getElementById(id);function esc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}function imageFor(d){return d.imageId?imageData[d.imageId]||'':''}
 function state(d){return d.model==='待核对'?'pending':d.model.includes('候选')?'candidate':'confirmed'}
 function photoMarkup(d){const src=imageFor(d);return src?`<img src="${src}" alt="${esc(d.name)}的产品图">`:'<span class="photo-placeholder">图片待核对</span>'}
-function priceLabel(d){return d.price==null?(d.jdUrl?'已下架':'价格待核对'):(d.jdUrl?'¥':'参考 ¥')+d.price}
+
+const newStandardProducts = new Set(['pro5', 'pb17', 'cube', 'flow', 'shell', 'magline', 'magcloud']);
+function listedPower(spec) {
+  const values = [...String(spec || '').matchAll(/(\d+(?:\.\d+)?)\s*W(?![a-z])/gi)].map(match => match[1] + 'W');
+  return [...new Set(values)].join(' / ') || '待核对';
+}
+
+function modelLabel(d) {
+  const result = d.model.match(/\bPB[A-Z0-9]+\b/i);
+  if (!result) return '待核对';
+  const suffix = d.model.includes('候选') ? '（候选）' : d.model.includes('对标') ? '（对标）' : '（清单）';
+  return result[0] + suffix;
+}
+function productPower(d) {
+  const power = listedPower(d.spec);
+  if (d.id === 'square20') return '45W / 65W';
+  if (d.id === 'flow') return '67W';
+  return power;
+}
+function priceLabel(d) {
+  const prices = d.variants.map(v => v.price).filter(value => value != null);
+  if (!prices.length) return d.jdUrl ? '已下架' : '价格待核对';
+  const min = Math.min(...prices);
+  const max = Math.max(...prices);
+  return min === max ? '¥' + min : '¥' + min + '–' + max;
+}
 function yFor(d){return d.price==null?650:Math.max(70,Math.min(590,100+(600-d.price)*1.2))}
-function render(){const plot=$('plot'),chart=$('chart');plot.replaceChildren();chart.querySelectorAll('.grid,.ytick').forEach(e=>e.remove());[[600,100],[500,220],[400,340],[300,460],[200,580],['待核价',650]].forEach(([label,y])=>{const t=document.createElement('div');t.className='ytick';t.textContent=label;t.style.top=y+'px';chart.appendChild(t);const g=document.createElement('div');g.className='grid';g.style.top=y+'px';chart.appendChild(g)});const q=$('search').value.trim().toLowerCase();groups.forEach((group,gi)=>{const col=document.createElement('div');col.className='group';col.style.width=group.width+'px';col.innerHTML=`<div class="group-name">${group.name}</div>`;plot.appendChild(col);let unpriced=0;data.filter(d=>d.group===gi).forEach((d,index)=>{let y=yFor(d);if(d.price==null)y+=unpriced++*125;const card=document.createElement('div');card.className='card '+state(d);card.style.left=group.width>=500&&index%2?'265px':'24px';card.style.top=y+'px';card.tabIndex=0;card.setAttribute('role','button');card.setAttribute('aria-label',d.name+'，查看参数与文档');card.innerHTML=`<div class="photo">${photoMarkup(d)}</div><div class="card-main"><div class="card-name">${esc(d.name)}</div><div class="card-model">${esc(d.model)}</div><div class="card-bottom"><b class="card-price ${d.price==null?'unknown':''}">${priceLabel(d)}</b><span class="sku">${d.skuCount} 条 SKU</span></div></div>`;card.hidden=!!q&&!(`${d.name} ${d.model} ${d.spec}`).toLowerCase().includes(q);card.onclick=()=>openDetail(d);card.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openDetail(d)}};col.appendChild(card)})});$('summary').textContent=`${data.length} 个品 · ${data.reduce((n,d)=>n+d.skuCount,0)} 条 SKU · ${data.filter(d=>d.price!=null).length} 个品已核对京东标价`}
+function render(){const plot=$('plot'),chart=$('chart');plot.replaceChildren();chart.querySelectorAll('.grid,.ytick').forEach(e=>e.remove());[[600,100],[500,220],[400,340],[300,460],[200,580],['待核价',650]].forEach(([label,y])=>{const t=document.createElement('div');t.className='ytick';t.textContent=label;t.style.top=y+'px';chart.appendChild(t);const g=document.createElement('div');g.className='grid';g.style.top=y+'px';chart.appendChild(g)});const q=$('search').value.trim().toLowerCase();groups.forEach((group,gi)=>{const col=document.createElement('div');col.className='group';col.style.width=group.width+'px';col.innerHTML=`<div class="group-name">${group.name}</div>`;plot.appendChild(col);let unpriced=0;data.filter(d=>d.group===gi).forEach((d,index)=>{let y=yFor(d);if(d.price==null)y+=unpriced++*125;const card=document.createElement('div');card.className='card '+state(d);card.style.left=group.width>=500&&index%2?'265px':'24px';card.style.top=y+'px';card.tabIndex=0;card.setAttribute('role','button');card.setAttribute('aria-label',d.name+'，查看参数与文档');card.innerHTML=`${newStandardProducts.has(d.id) ? '<span class="standard-badge" title="新国标" aria-label="新国标">新</span>' : ''}<div class="photo">${photoMarkup(d)}</div><div class="card-main"><div class="card-name">${esc(d.name)}</div><div class="card-model">型号 ${esc(modelLabel(d))}</div><div class="card-power">功率 ${esc(productPower(d))}</div><div class="card-bottom"><b class="card-price ${d.price==null?'unknown':''}">价格 ${esc(priceLabel(d))}</b></div></div>`;card.hidden=!!q&&!(`${d.name} ${d.model} ${d.spec}`).toLowerCase().includes(q);card.onclick=()=>openDetail(d);card.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openDetail(d)}};col.appendChild(card)})});$('summary').textContent=`${data.length} 个品 · ${data.reduce((n,d)=>n+d.skuCount,0)} 条 SKU · ${data.filter(d=>d.price!=null).length} 个品已核对京东标价`}
 function openDetail(d) {
   $('detailTitle').textContent = d.name;
   const gallery = $('skuPhotos');
@@ -115,16 +154,22 @@ function openDetail(d) {
     ['SKU 数量', d.skuCount + ' 条'],
     ['对标型号', d.model],
     ['电池容量', d.capacity ? d.capacity + 'mAh' : '待核对'],
-    ['产品参数', d.spec],
+    ['功率', productPower(d)],
+    ['详细参数', d.spec],
     ['京东标价', d.price == null ? '已下架' : '¥' + Math.min(...d.variants.map(v => v.price)) + (new Set(d.variants.map(v => v.price)).size > 1 ? '–¥' + Math.max(...d.variants.map(v => v.price)) : '')],
   ];
+  if (newStandardProducts.has(d.id)) rows.push(['国标', '新国标']);
   if (d.jdDate) rows.push(['核价日期', d.jdDate]);
   if (d.price == null && d.referencePrice != null) rows.push(['大盘参考价', '¥' + d.referencePrice]);
   rows.push(['核对说明', d.note]);
   $('details').innerHTML = rows.map(([key, value]) => `<dt>${esc(key)}</dt><dd>${esc(value)}</dd>`).join('');
-  const links = d.jdUrl ? [['京东商品页', d.jdUrl], ...d.docs] : d.docs;
-  $('docLinks').innerHTML = links.map(([name, url]) => `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(name)}</a>`).join('');
-  $('docLinks').querySelector('a').id = 'selectedSkuLink';
+  const documents = d.docs.filter(([, url]) => url !== 'https://lanhevip.feishu.cn/wiki/JCjTwIrc6izAdhkckYwcwL0kntS');
+  const documentList = documents.map(([name, url]) =>
+    `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(name)}</a>`
+  ).join('');
+  $('docLinks').innerHTML = `<a id="selectedSkuLink" href="${esc(d.jdUrl)}" target="_blank" rel="noopener">查看当前 SKU 的京东参数</a>
+    ${documentList || '<p class="doc-missing">专用参数文档待补</p>'}
+    <a href= + directory +  target="_blank" rel="noopener">飞书产品资料目录</a>`;
   gallery.firstElementChild.click();
   $('dialog').showModal();
 }
