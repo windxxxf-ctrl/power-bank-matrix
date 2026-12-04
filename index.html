@@ -13,6 +13,8 @@
     nav a { display: block; border-radius: 7px; padding: 7px 12px; color: #344867; text-decoration: none; font-weight: 600; }
     nav a[aria-current="page"] { color: #fff; background: #203e68; }
     nav a:focus-visible { outline: 2px solid #4173c5; outline-offset: 2px; }
+    .standalone-link { color: #284f80; padding: 6px 0; font-weight: 650; text-underline-offset: 3px; }
+    .standalone-link:focus-visible { outline: 2px solid #4173c5; outline-offset: 2px; }
     main { position: relative; overflow: hidden; }
     iframe { display: block; width: 100%; height: 100%; border: 0; }
     iframe[hidden] { display: none; }
@@ -26,6 +28,7 @@
       <a href="#future" data-matrix="future" aria-current="page">未来大盘</a>
       <a href="#self" data-matrix="self">自营充电宝</a>
     </nav>
+    <a id="standalone-link" class="standalone-link" href="self-operated.html?v=1a2ff27fff6c" hidden>打开自营独立页</a>
   </header>
   <main>
     <iframe id="future" src="future-matrix.html?v=deb983f8dcea" title="充电宝未来大盘"></iframe>
@@ -33,10 +36,12 @@
   </main>
   <script>
     const tabs = [...document.querySelectorAll('[data-matrix]')];
+    const standaloneLink = document.getElementById('standalone-link');
     let activeFrame;
 
     function showMatrix() {
       const selected = location.hash === '#self' ? 'self' : 'future';
+      standaloneLink.hidden = selected !== 'self';
       for (const tab of tabs) {
         const frame = document.getElementById(tab.dataset.matrix);
         const active = frame.id === selected;

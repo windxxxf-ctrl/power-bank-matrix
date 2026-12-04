@@ -1,1 +1,463 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>自营充电宝</title><meta http-equiv="refresh" content="0; url=./#self"><a href="./#self">打开自营充电宝矩阵</a></html>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>自营充电宝｜产品矩阵</title>
+<style>
+  :root{--ink:#1d2532;--line:#dce3ef;--muted:#768293;--blue:#4366cb;--red:#ce5757}
+  *{box-sizing:border-box}body{margin:0;background:#eaf0f7;color:var(--ink);font:14px/1.45 "Microsoft YaHei","PingFang SC",Arial,sans-serif}button,input{font:inherit}
+  .toolbar{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid #dce2eb;box-shadow:0 3px 16px #1522380e;display:flex;align-items:center;gap:12px;padding:10px 17px;min-height:68px}.brand{display:flex;align-items:center;gap:9px;margin-right:auto}.brand-mark{width:34px;height:34px;border-radius:10px;background:#1c2d4b;color:#fff;display:grid;place-items:center;font-weight:800}.brand strong{display:block;font-size:15px}.brand small{display:block;font-size:10px;color:#8290a1}.controls{display:flex;gap:6px;align-items:center;background:#f5f7fb;border:1px solid #e4eaf2;border-radius:10px;padding:4px}.controls button,.toolbar>a{border:1px solid #d0d8e6;border-radius:8px;padding:6px 10px;background:#fff;color:#32415b;text-decoration:none;cursor:pointer;white-space:nowrap}.controls input{width:100px;accent-color:#2b477e}.controls output{min-width:43px;text-align:center;font-weight:800;font-variant-numeric:tabular-nums}.search{width:200px;border:1px solid #d0d8e6;border-radius:8px;padding:7px 10px;outline:none}.search:focus{border-color:#5d78c0;box-shadow:0 0 0 3px #5d78c020}
+  .notice{max-width:1160px;margin:12px auto 0;padding:9px 13px;border:1px solid #e9d39a;background:#fff8e9;color:#7a5d1c;border-radius:8px;font-size:12px;text-align:center}.help{text-align:center;color:#69778a;font-size:12px;margin:5px 0 2px}
+  .viewer{width:100%;height:calc(100vh - 132px);min-height:480px;overflow:auto;padding:15px 18px 25px;cursor:grab}.viewer.dragging,.viewer.dragging *{cursor:grabbing!important;user-select:none}.stage{position:relative;margin:0 auto;overflow:clip}.sheet{width:4320px;margin:0;background:#fff;border:1px solid #dce4ee;border-radius:14px;padding:42px 48px 34px;box-shadow:0 16px 45px #14203719;transform-origin:top left}.sheet h1{text-align:center;font-size:50px;line-height:1.2;margin:0}.subtitle{text-align:center;font-size:18px;font-weight:700;color:#cc5959;margin:8px 0 20px}.legend{display:flex;gap:8px;align-items:center;margin-bottom:22px}.legend span{border:1px solid #e2e7ee;border-radius:5px;padding:5px 9px;color:#5f6b7b;font-size:12px}.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px}.dot.confirmed{background:#4d87a7}.dot.candidate{background:#d78a58}.dot.pending{background:#9da8b7}
+  .chart{height:1100px;position:relative;padding-left:85px;padding-bottom:65px}.axis-title{position:absolute;left:0;top:-11px;font-weight:700}.yaxis{position:absolute;left:70px;top:7px;bottom:65px;border-left:2px solid #313944}.grid{position:absolute;left:84px;right:0;border-top:1px dashed #d0d7e3}.ytick{position:absolute;left:0;width:61px;text-align:right;transform:translateY(-50%);font-weight:750;color:#4d5868}.plot{position:relative;width:100%;height:100%;display:flex}.group{position:relative;height:100%;flex:none;border-right:1px dashed #c4cfe4}.group-name{position:absolute;left:3px;right:3px;bottom:-61px;height:52px;background:#1b1e25;color:white;display:grid;place-items:center;font-size:19px;font-weight:750;border-radius:3px}.group-count{position:absolute;top:-20px;left:10px;font-size:11px;color:#8d98a8}
+  .card{position:absolute;width:240px;height:112px;border:1px solid var(--border);background:var(--bg);border-radius:9px;box-shadow:0 3px 9px #18263a16;padding:9px;display:flex;gap:9px;cursor:pointer;z-index:2;transition:transform .16s,box-shadow .16s}.card[hidden]{display:none}.card:hover,.card:focus-visible{transform:translateY(-3px);box-shadow:0 8px 22px #18263a35;outline:2px solid #5373cb;outline-offset:1px}.card.confirmed{--border:#7cafc1;--bg:#eff8fb}.card.candidate{--border:#e2a578;--bg:#fff8f1}.card.pending{--border:#c4cbd5;--bg:#f7f8fa}.photo{width:78px;min-width:78px;height:89px;border-radius:6px;background:#fff;border:1px solid #e3e8ee;display:grid;place-items:center;overflow:hidden}.photo img{width:100%;height:100%;object-fit:contain}.photo-placeholder{font-size:10px;color:#a0aab8;text-align:center}.card-main{min-width:0;display:flex;flex-direction:column;justify-content:space-between}.card-name{font-size:12px;font-weight:750;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.card-model{font-size:11px;color:#607188;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.card-bottom{display:flex;align-items:flex-end;justify-content:space-between;gap:3px}.card-price{font-size:15px;color:#c64f4f;font-weight:800}.card-price.unknown{font-size:10px;color:#929eae;font-weight:500}.sku{font-size:10px;color:#6c7888;white-space:nowrap}.footer{display:flex;justify-content:space-between;border-top:1px solid #e8ecf1;color:#7b8797;font-size:11px;padding-top:12px;margin-top:7px}
+  dialog{border:0;border-radius:16px;padding:0;width:880px;max-width:calc(100vw - 24px);max-height:calc(100vh - 30px);overflow:auto;box-shadow:0 25px 85px #111b3059}dialog::backdrop{background:#17243aa8}.dialog-head{display:flex;align-items:center;justify-content:space-between;padding:17px 22px;border-bottom:1px solid #e4e9ef}.dialog-head h2{font-size:21px;margin:0}.dialog-head button{border:0;background:#f0f3f7;border-radius:8px;padding:7px 11px;cursor:pointer}.dialog-body{display:grid;grid-template-columns:290px 1fr;gap:22px;padding:22px}.dialog-photo{width:290px;height:290px;display:grid;place-items:center;background:#f7f9fb;border:1px solid #e4e9ef;border-radius:11px}.dialog-photo img{width:100%;height:100%;object-fit:contain}.dialog-photo .photo-placeholder{font-size:16px}.detail dl{display:grid;grid-template-columns:106px 1fr;gap:10px 14px;margin:0}.detail dt{color:#8190a1}.detail dd{margin:0;font-weight:650}.docs{border-top:1px solid #e5eaf0;margin-top:16px;padding-top:13px}.docs h3{font-size:14px;margin:0 0 8px}.docs a{display:inline-block;margin:0 7px 7px 0;padding:6px 9px;background:#eef3fc;color:#3154a6;border-radius:6px;text-decoration:none}.docs a:hover{text-decoration:underline}.dialog-note{color:#8c98a7;font-size:11px;margin:4px 0 0}
+  @media(max-width:850px){.toolbar{flex-wrap:wrap}.brand{width:100%}.search{width:160px}.controls{order:3;width:100%}.controls input{flex:1}.viewer{height:calc(100vh - 245px)}.dialog-body{display:block}.dialog-photo{width:100%;height:220px;margin-bottom:16px}.notice{margin:9px}.help{margin:4px 9px}}
+  @media print{@page{size:A2 landscape;margin:7mm}.toolbar,.notice,.help,dialog{display:none!important}body{background:white}.viewer{overflow:visible;height:auto;padding:0}.stage{overflow:visible;width:4320px!important;height:auto!important}.sheet{transform:scale(.55)!important;box-shadow:none;border:0}}
+</style>
+
+<style id="product-detail-design">
+  .matrix-switch{display:inline-flex;flex-shrink:0;align-items:center;padding:7px 12px;border:1px solid #cbd5e1;border-radius:8px;background:#fff;color:#233c62;text-decoration:none;font-size:14px;font-weight:650}
+  .matrix-switch:hover{background:#edf4ff}
+  dialog.product-detail{box-sizing:border-box;width:min(1080px,calc(100% - 32px));max-width:none;max-height:calc(100dvh - 32px);padding:0;border:1px solid #dce5f1;border-radius:20px;color:#172641;background:white;box-shadow:0 32px 100px #12234259;overscroll-behavior:contain}
+  .product-detail::backdrop{background:#142135b3}
+  .product-detail .dialog-head{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 26px;background:#fff;border-bottom:1px solid #dce5f1}
+  .product-detail .dialog-head h2{margin:0;font-size:clamp(20px,3vw,28px);line-height:1.25;text-wrap:balance}
+  .product-detail .dialog-head button{flex-shrink:0;min-height:40px;padding:7px 14px;border:1px solid #d5deeb;border-radius:9px;background:#f5f8fc;color:#20385d;cursor:pointer}
+  .product-detail .dialog-body{display:grid;grid-template-columns:minmax(250px,38%) minmax(0,1fr);gap:24px;padding:24px 26px;align-items:start}
+  .product-detail .detail-media{margin:0;min-width:0}
+  .product-detail img#detailImage,.product-detail .dialog-photo{display:grid;place-items:center;width:100%;height:350px;border:1px solid #dce5f1;border-radius:14px;background:#f6f8fc;object-fit:contain}
+  .product-detail .dialog-photo img{display:block;width:100%;height:100%;min-height:0;object-fit:contain}
+  .product-detail figcaption,.product-detail .dialog-note{margin:8px 0 0;color:#4c607b;font-size:13px;line-height:1.5}
+  .product-detail .detail-copy{min-width:0}
+  .product-detail .detail-copy h3{margin:0 0 10px;color:#233f67;font-size:16px}
+  .product-detail .detail-copy dl{margin:0;display:grid;grid-template-columns:minmax(90px,23%) minmax(0,1fr);gap:0;border:1px solid #dce5f1;border-radius:12px;overflow:hidden;background:#fff}
+  .product-detail .detail-copy dt,.product-detail .detail-copy dd{margin:0;padding:10px 12px;border-bottom:1px solid #e8edf5;font-size:15px;line-height:1.45;overflow-wrap:anywhere}
+  .product-detail .detail-copy dt{color:#506681;background:#f5f8fc}
+  .product-detail .detail-copy dd{color:#172641;font-weight:600}
+  .product-detail .detail-copy dt:nth-last-child(2),.product-detail .detail-copy dd:last-child{border-bottom:0}
+  .product-detail .docs{margin:20px 0 0;padding:0;border:0}
+  .product-detail .docs a{display:inline-flex;align-items:center;min-height:42px;padding:8px 12px;margin:0 7px 7px 0;border-radius:8px;background:#edf3ff;color:#254d9a;font-size:14px;font-weight:650;text-decoration:none}
+  .product-detail .docs a:hover{text-decoration:underline}
+  .product-detail :focus-visible,.matrix-switch:focus-visible{outline:2px solid #3566bc;outline-offset:2px}
+  @media(max-width:680px){
+    dialog.product-detail{width:calc(100% - 16px);max-height:calc(100dvh - 16px);border-radius:14px}
+    .product-detail .dialog-head{padding:14px}
+    .product-detail .dialog-body{grid-template-columns:1fr;padding:14px;gap:16px}
+    .product-detail img#detailImage,.product-detail .dialog-photo{height:min(32dvh,240px)}
+    .product-detail .detail-copy dl{grid-template-columns:minmax(82px,27%) minmax(0,1fr)}
+    .product-detail .detail-copy dt,.product-detail .detail-copy dd{padding:8px;font-size:14px}
+  }
+  @media print{.product-detail{display:none!important}}
+</style>
+
+<style>
+  .sku-photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(92px,1fr));gap:6px;margin-top:12px}
+  .sku-photos button{display:grid;gap:4px;justify-items:center;min-width:0;padding:5px 2px;border:1px solid #cbd7e6;border-radius:8px;background:#fff;color:#20385d;cursor:pointer}
+  .sku-photos button[aria-pressed="true"]{border-color:#315aa1;background:#eef4ff}
+  .sku-photos img{width:48px;height:48px;object-fit:contain}
+  .sku-photos span{font-size:11px;overflow-wrap:anywhere}
+</style>
+
+<style>
+  .card .card-main{flex:1;justify-content:center;gap:3px}
+  .card .card-model,.card .card-power{font-size:11px;line-height:1.22;color:#435c7b}
+  .card .card-price{white-space:nowrap;font-size:14px}
+  .card .card-price.unknown{font-size:11px}
+  .product-detail .docs .doc-missing{color:#546984;font-size:14px;margin:0 0 8px}
+</style>
+
+<style id="standard-badge-style">
+  .standard-badge{position:absolute;top:0;left:0;display:inline-flex;align-items:center;justify-content:center;
+    z-index:3;min-width:21px;height:20px;padding:0 4px;border-radius:8px 0 7px 0;
+    background:#08714b;color:white;font-size:12px;font-weight:800;line-height:1;pointer-events:none}
+</style>
+<style>
+  body{background:#edf2f8}
+  .matrix-view{display:inline-flex;flex:none;gap:2px;padding:3px;border:1px solid #dce5f0;border-radius:10px;background:#edf3fa}
+  .matrix-view button{border:0;border-radius:7px;padding:5px 11px;background:transparent;color:#344867;white-space:nowrap;font-weight:700;cursor:pointer}
+  .matrix-view button[aria-pressed="true"]{background:#254b79;color:#fff}
+  .matrix-view button:focus-visible{outline:2px solid #4173c5;outline-offset:2px}
+  .help{font-size:12px;color:#50627a}
+  .sheet{padding:18px 20px 12px;border-color:#d9e3ef;border-radius:20px;box-shadow:0 10px 36px #203e6512}
+  .sheet-heading{display:flex;align-items:baseline;gap:14px 25px;flex-wrap:wrap;margin-bottom:8px}
+  .sheet h1{text-align:left;font-size:48px;font-weight:800;letter-spacing:.015em;color:#172b45}
+  .sheet .subtitle{text-align:left;margin:0;color:#546984;font-size:21px;font-weight:650}
+  .legend{margin:0 0 8px;gap:9px;flex-wrap:wrap}
+  .legend span{border:1px solid #e0e9f4;border-radius:8px;background:#f6f9fd;padding:4px 10px;font-size:17px;color:#405876}
+  .legend .dot{width:11px;height:11px;vertical-align:1px}
+  .chart{padding-left:94px;padding-bottom:10px}
+  .chart .yaxis{left:91px;top:71px;bottom:9px;border-left:1px solid #92a8c1}
+  .chart .xaxis{position:absolute;top:0;right:1px;color:#3d5472;font-weight:750;font-size:20px}
+  .chart .axis-title{top:52px;font-size:18px;color:#3d5472;white-space:nowrap}
+  .chart .ytick{left:0;width:82px;font-size:21px;color:#3d5472;font-variant-numeric:tabular-nums}
+  .chart .grid{left:92px;border-color:#d2dfed;pointer-events:none}
+  .chart .group{border-right:1px solid #e4ecf5;background:#fafcff}
+  .chart .group:nth-child(even){background:#f2f7fc}
+  .chart .group-name{top:22px;bottom:auto;left:6px;right:6px;height:37px;border:1px solid #dce7f4;border-radius:9px;background:#e7f0fb;color:#223e63;font-size:24px;font-weight:800;font-variant-numeric:tabular-nums}
+  .chart .card{width:239px;height:106px;padding:7px;gap:8px;border:1px solid #b3c8e1;border-radius:12px;background:#fff;box-shadow:0 3px 7px #243b5518}
+  .chart .card.candidate{border-color:#daaf8e}.chart .card.pending{border-color:#bac5d5}
+  .chart .card:hover,.chart .card:focus-visible{z-index:4}
+  .chart .card .photo{width:54px;min-width:54px;height:100%;border:0;border-radius:8px;background:#f5f8fc}
+  .chart .card .card-main{gap:2px;justify-content:space-between}
+  .chart .card .card-name{font-size:22px;line-height:1.04;color:#122b48;letter-spacing:-.02em}
+  .chart .card .card-meta{display:flex;align-items:center;gap:5px;min-width:0;line-height:1}
+  .chart .card .card-model{font-size:14px;color:#50627a;font-weight:650}
+  .chart .card .card-bottom{justify-content:space-between;gap:5px;align-items:baseline;white-space:nowrap}
+  .chart .card .card-power{font-size:22px;line-height:1;color:#304d6f;font-weight:750;letter-spacing:-.04em}
+  .chart .card .card-price{font-size:24px;line-height:1;letter-spacing:-.04em;color:#194d7f}
+  .chart .card .card-price.unknown,.chart .card .card-power.unknown{font-size:15px;color:#586a80}
+  .chart .card .card-price.reference{color:#864316}
+  .chart .card .reference-label{margin-right:2px;font-size:14px;font-weight:650}
+  .chart .card .card-status{border-radius:4px;padding:2px 4px;background:#f3e9df;color:#744931;font-size:12px;font-weight:750;white-space:nowrap}
+  .sheet .footer{margin-top:4px;padding-top:6px}
+  .chart .standard-badge{min-width:24px;height:22px;font-size:14px}
+</style>
+
+<style>
+  body { display: flex; flex-direction: column; min-height: 0; height: 100dvh; overflow: hidden; }
+  body > .toolbar { position: static; flex: none; flex-wrap: wrap; gap: 6px 12px; padding: 6px 12px; min-height: 0; box-shadow: none; }
+  .toolbar .brand, .toolbar .matrix-switch, .toolbar #editBtn, .toolbar button[onclick], body > .notice { display: none; }
+  .toolbar .controls, .toolbar .zoom-controls { max-width: 100%; }
+  .toolbar .controls { order: initial; width: auto; }
+  .toolbar input[type="range"] { min-width: 44px; width: clamp(44px, 12vw, 118px); }
+  body > .viewer { flex: 1; height: auto; min-height: 0; }
+  body > .viewer[hidden] { display: none; }
+  body > .catalog { min-height: 0; margin: 0; overflow: auto; }
+  body > .help, body > .helpbar { margin: 7px 10px 0; }
+  @media print { body { display: block; height: auto; overflow: visible; } }
+</style>
+
+<style>
+  .toolbar .brand { display: flex; width: auto; }
+  .toolbar .matrix-switch { display: inline-block; }
+  @media (max-width: 850px) {
+    .toolbar .brand { order: -2; }
+    .toolbar .matrix-switch { order: -1; }
+  }
+</style>
+</head>
+<body>
+<header class="toolbar"><div class="brand"><span class="brand-mark">自</span><div><strong>自营充电宝</strong><small>15 个品 · 29 条 SKU 清单</small></div></div><div class="controls"><button id="minus" title="快捷键 -">−</button><input id="range" type="range" min="5" max="400" step="1" value="100" aria-label="缩放"><button id="plus" title="快捷键 +">＋</button><output id="zoomLabel">100%</output><button id="fit">一屏全览</button><button id="reset">实际大小</button></div><div class="matrix-view" role="group" aria-label="自营矩阵横轴"><button type="button" data-axis="power" aria-pressed="true">按功率</button><button type="button" data-axis="series" aria-pressed="false">按系列</button></div><input id="search" class="search" type="search" placeholder="搜索产品 / 型号 / SKU" aria-label="搜索产品、型号或 SKU"><a class="matrix-switch" href="./#self">返回产品矩阵</a></header>
+<div class="notice">京东标价核对于 2026-12-04，取商品页显示的标价。</div>
+<div class="help">单击产品图片看详细参数及文档 · 放大后左键拖动或滑动 · 快捷键 ＋ 放大、－ 缩小、0 一屏全览</div>
+<div class="viewer" id="viewer"><div class="stage" id="stage"><main class="sheet" id="sheet"><div class="sheet-heading"><h1>自营充电宝产品矩阵</h1><p class="subtitle" id="summary"></p></div><div class="legend"><span id="axisNote">多功率按最高档归列，价格区间按最低标价定位</span><span>新 = 有新国标依据</span></div><div class="chart" id="chart"><div class="axis-title">价格 / 元 ↑</div><div class="yaxis"></div><div class="plot" id="plot"></div><div class="xaxis" id="xaxis">功率档位 / W →</div></div><footer class="footer"><span>商品清单：用户提供 · 产品资料：飞书“移动电源培训资料”</span><span>京东标价不含活动优惠，核对日期见商品详情</span></footer></main></div></div>
+<dialog id="dialog" class="product-detail" aria-labelledby="detailTitle">
+  <div class="dialog-head"><h2 id="detailTitle"></h2><button type="button" id="close" autofocus>关闭</button></div>
+  <div class="dialog-body">
+    <figure class="detail-media"><div class="dialog-photo" id="detailPhoto"></div><figcaption id="photoSource"></figcaption><div id="skuPhotos" class="sku-photos" aria-label="SKU 图片和标价"></div></figure>
+    <section class="detail-copy">
+      <h3>产品参数与对标</h3><dl id="details"></dl>
+      <section class="docs"><h3>参数文档与商品页</h3><div id="docLinks"></div><p class="dialog-note">飞书文档按原有权限开放，需登录核对。</p></section>
+    </section>
+  </div>
+</dialog>
+<script>
+const data=[{"id":"magdual10","name":"小云宝—自带磁吸双线10000毫安","group":0,"skuCount":2,"capacity":10000,"model":"PB20","spec":"10000mAh，磁吸，自带双线；京东规格栏列 22.5W。","price":238,"imageId":"jd-magdual10","note":"两条京东 SKU 的型号均为 PB20。型号资料覆盖 PB20 和 PB20A，按资料内的 PB20 条目核对线材版本。","referencePrice":null,"jdUrl":"https://item.jd.com/100196294116.html","jdDate":"2026-12-04","variants":[{"sku":"100196294116","price":238,"imageId":"jd-magdual10","label":"","model":"PB20","certModel":"PB20","capacity":"10000mAh","weight":"195g","size":"长101.2mm 宽67mm 高14.9mm","listedWatts":"22.5W","wattHours":"37Wh","title":"图拉斯磁吸充电宝新款【新超薄自带双线】3C认证可上飞机1万毫安快充移动电源适用苹果18-14华为安卓"},{"sku":"100154642965","price":238,"imageId":"sku-100154642965","label":"","model":"PB20","certModel":"PB20","capacity":"10000mAh","weight":"195g","size":"长101.2mm 宽67mm 高14.9mm","listedWatts":"22.5W","wattHours":"37Wh","title":"图拉斯磁吸充电宝新款【新超薄自带双线】3C认证可上飞机1万毫安快充移动电源适用苹果18-14华为安卓"}],"modelSource":"京东规格","power":"22.5W","cardName":"小云宝磁吸双线 1万"},{"id":"magdual20","name":"小云宝—自带磁吸双线20000毫安","group":0,"skuCount":1,"capacity":20000,"model":"PB20C","spec":"20000mAh，45W 快充，磁吸固定，自带 C + Lightning 双线。","price":398,"imageId":"jd-magdual20","note":"指定京东 SKU 的规格型号、认证型号均为 PB20C，容量 20000mAh。未来大盘原图同型号写 10000mAh，保留来源差异。","referencePrice":null,"jdUrl":"https://item.jd.com/100309827280.html","jdDate":"2026-12-04","variants":[{"sku":"100309827280","price":398,"imageId":"jd-magdual20","label":"","model":"PB20C","certModel":"PB20C","capacity":"20000mAh","weight":"369g","size":"长110mm 宽67mm 高28mm","listedWatts":"45W","wattHours":"74Wh","title":"图拉斯充电宝新款20000毫安【45W快充】自带双线3C认证可上飞机超薄磁吸移动电源适用苹果18-12华为白"}],"modelSource":"京东规格","power":"45W","cardName":"小云宝磁吸双线 2万"},{"id":"pro5","name":"小云宝pro-5000毫安","group":1,"skuCount":1,"capacity":5000,"model":"PB27A","spec":"5000mAh，磁吸，京东规格栏列 20W。","price":398,"imageId":"jd-pro5","note":"标价和图片对应详情所列的京东自营 SKU。","referencePrice":398,"jdUrl":"https://item.jd.com/100427483964.html","jdDate":"2026-12-04","variants":[{"sku":"100427483964","price":398,"imageId":"jd-pro5","label":"","model":"PB27A","certModel":"PB27A","capacity":"5000mAh","weight":"118g","size":"长102mm 宽69.6mm 高8.5mm","listedWatts":"20W","wattHours":"19.6Wh","title":"图拉斯新款小云宝Pro【新国标】超薄磁吸充电宝5000mAh小巧轻巧便携新3C认证可上飞机适用苹果18-12华为"}],"standard":{"verified":true,"evidence":"指定京东 SKU 标题标注「新国标」，规格型号和认证型号均为 PB27A。"},"modelSource":"京东规格","power":"20W","cardName":"小云宝 Pro 5000mAh"},{"id":"pro10","name":"小云宝pro-10000毫安","group":1,"skuCount":3,"capacity":10000,"model":"PB28","spec":"10000mAh，磁吸，京东规格栏列 30W。","price":458,"imageId":"jd-pro10","note":"三条 SKU 的京东型号和认证型号均为 PB28。PB28A 为未来大盘规划型号。","referencePrice":458,"jdUrl":"https://item.jd.com/100355126974.html","jdDate":"2026-12-04","variants":[{"sku":"100355126974","price":458,"imageId":"jd-pro10","label":"","model":"PB28","certModel":"PB28","capacity":"10000mAh","weight":"195g","size":"长103.6mm 宽70.1mm 高14mm","listedWatts":"30W","wattHours":"38.5Wh","title":"图拉斯新款小云宝Pro【满足新国标测试要求】超薄磁吸充电宝10000mAh新3C认证可上飞机适用苹果18-12华为"},{"sku":"100355126996","price":458,"imageId":"sku-100355126996","label":"","model":"PB28","certModel":"PB28","capacity":"10000mAh","weight":"195g","size":"长103.6mm 宽70.1mm 高14mm","listedWatts":"30W","wattHours":"38.5Wh","title":"图拉斯新款小云宝Pro【满足新国标测试要求】超薄磁吸充电宝10000mAh新3C认证可上飞机适用苹果18-12华为"},{"sku":"100326556163","price":458,"imageId":"sku-100326556163","label":"","model":"PB28","certModel":"PB28","capacity":"10000mAh","weight":"195g","size":"长103.6mm 宽70.1mm 高14mm","listedWatts":"30W","wattHours":"38.5Wh","title":"图拉斯新款小云宝Pro【满足新国标测试要求】超薄磁吸充电宝10000mAh新3C认证可上飞机适用苹果18-12华为"}],"standard":{"verified":false,"evidence":"三条京东 SKU 的标题均写「满足新国标测试要求」。PB28 的整机证书执行标准待核对。"},"modelSource":"京东规格","power":"30W","cardName":"小云宝 Pro 10000mAh"},{"id":"ibao","name":"小 i 宝（小冰条）","group":2,"skuCount":2,"capacity":12800,"model":"PB32","spec":"京东两条 SKU 均显示 12800mAh，65W 快充，自带双线。","price":278,"imageId":"sku-100291129077","note":"原清单写 10000mAh，未来大盘的 PB32 原图为 13000mAh。两条指定 SKU 的京东规格型号均为 PB32，容量 12800mAh，功率 65W。","variants":[{"sku":"100291129077","price":278,"imageId":"sku-100291129077","label":"","model":"PB32","certModel":"PB32","capacity":"12800mAh","weight":"288g","size":"长100mm 宽47mm 高45.5mm","listedWatts":"65W","wattHours":"46.08Wh","title":"图拉斯26年新款小冰条充电宝【AVS调控丨65W快充】12800mAh大容量自带双线双快充超小便携3C认证可上飞机"},{"sku":"100379547160","price":278,"imageId":"sku-100379547160","label":"","model":"PB32","certModel":"PB32","capacity":"12800mAh","weight":"288g","size":"长100mm 宽47mm 高45.5mm","listedWatts":"65W","wattHours":"46.08Wh","title":"图拉斯26年新款小冰条充电宝【AVS调控丨65W快充】12800mAh大容量自带双线双快充超小便携3C认证可上飞机"}],"jdUrl":"https://item.jd.com/100291129077.html","jdDate":"2026-12-04","modelSource":"京东规格","power":"65W","cardName":"小 i 宝（小冰条）"},{"id":"pb17","name":"三合一随心充10000mAh","group":3,"skuCount":1,"capacity":10000,"model":"PB17D","spec":"10000mAh，65W 快充，伸缩线、折叠插脚。","price":null,"imageId":"sku-100316944945","note":"SKU 100316944945 的京东页面显示「商品已下架」。规格型号和认证型号均为 PB17D；¥558 为用户确认的参考价。原清单候选 PB17 保留在未来大盘原图条目。","variants":[{"sku":"100316944945","price":null,"imageId":"sku-100316944945","label":"","status":"delisted","model":"PB17D","certModel":"PB17D","capacity":"10000mAh","weight":"395g","size":"长113mm 宽61.4mm 高44.7mm","listedWatts":"65W","wattHours":"32Wh","title":"图拉斯充电宝【2026新国标3C认证】三合一随心充10000mAh 65W快充自带伸缩线折叠插脚自带插头适用苹果18"}],"jdUrl":"https://item.jd.com/100316944945.html","jdDate":"2026-12-04","referencePrice":558,"standard":{"verified":true,"evidence":"京东商品标题标注「2026新国标3C认证」，规格型号为 PB17D。"},"modelSource":"京东规格","power":"65W","referencePriceSource":"用户确认","cardName":"三合一随心充"},{"id":"wearable","name":"三合一随心充10000mAh（穿戴款）","group":3,"skuCount":1,"capacity":10000,"model":"PB37","spec":"10000mAh，45W 快充，自带伸缩线与折叠插脚，京东选项为穿戴款 Pro。","price":448,"imageId":"jd-wearable","note":"京东型号和认证型号均为 PB37。穿戴款按对应京东 SKU 单列。","referencePrice":null,"jdUrl":"https://item.jd.com/100319891965.html","jdDate":"2026-12-04","variants":[{"sku":"100319891965","price":448,"imageId":"jd-wearable","label":"","model":"PB37","certModel":"PB37","capacity":"10000mAh","weight":"330g","size":"长113mm 宽58mm 高41mm","listedWatts":"45W","wattHours":"36Wh","title":"图拉斯充电宝【Papi酱同款】三合一10000mAh45W快充自带伸缩线折叠插脚可挂包3C认证可上飞机适用苹果18"}],"modelSource":"京东规格","power":"45W","cardName":"随心充穿戴款"},{"id":"square20","name":"小方块 20000mAh 自带双线","group":4,"skuCount":2,"capacity":20000,"model":"PB19D / PB19B","spec":"两款均为 20000mAh 双线。PB19D 商品标题及规格栏为 65W。PB19B 商品标题为 45W，规格栏另列 22.5W。","price":398,"imageId":"jd-square20","note":"SKU 100319076081 的型号为 PB19D，京东标 20000mAh，未来大盘同型号原图为 10000mAh。SKU 100416237272 的型号为 PB19B，45W 与 22.5W 的使用口径待核对。","referencePrice":null,"jdUrl":"https://item.jd.com/100319076081.html","jdDate":"2026-12-04","variants":[{"sku":"100319076081","price":398,"imageId":"jd-square20","label":"65W","model":"PB19D","certModel":"PB19D","capacity":"20000mAh","weight":"399g","size":"长83mm 宽61mm 高48mm","listedWatts":"65W","wattHours":"77Wh","title":"图拉斯新款充电宝【AVS快充】小方块20000毫安65W自带双线3C认证可上飞机大容量移动电源适配苹果18华为"},{"sku":"100416237272","price":398,"imageId":"sku-100416237272","label":"45W","model":"PB19B","certModel":"PB19B","capacity":"20000mAh","weight":"399g","size":"长83.6mm 宽62mm 高48.5mm","listedWatts":"22.5W","wattHours":"72Wh","title":"图拉斯新款充电宝【AVS快充】小方块20000毫安45W自带双线3C认证可上飞机大容量移动电源适配苹果18华为"}],"modelSource":"京东规格","power":"45W / 65W","cardName":"小方块 20000mAh"},{"id":"cube","name":"Cube系列伸缩线","group":5,"skuCount":2,"capacity":10000,"model":"PB31","spec":"10000mAh，45W 快充，支持 AVS，自带伸缩线。","price":428,"imageId":"jd-cube","note":"标价和图片对应详情所列的京东自营 SKU。","referencePrice":null,"jdUrl":"https://item.jd.com/100422050064.html","jdDate":"2026-12-04","variants":[{"sku":"100422050064","price":428,"imageId":"jd-cube","label":"","model":"PB31","certModel":"PB31","capacity":"10000mAh","weight":"249g","size":"长70mm 宽58mm 高39mm","listedWatts":"45W","wattHours":"37.5Wh","title":"图拉斯新款Cube充电宝【AVS|新国标】3C认证可上飞机10000mAh自带伸缩线挂包便携45W快充适用苹果18华为"},{"sku":"100342085609","price":428,"imageId":"sku-100342085609","label":"","model":"PB31","certModel":"PB31","capacity":"10000mAh","weight":"249g","size":"长70mm 宽58mm 高39mm","listedWatts":"45W","wattHours":"37.5Wh","title":"图拉斯新款Cube充电宝【AVS|新国标】3C认证可上飞机10000mAh自带伸缩线挂包便携45W快充适用苹果18华为"}],"standard":{"verified":true,"evidence":"两条京东 SKU 的规格型号均为 PB31，执行标准栏均明确列出 GB 47372-2026。"},"modelSource":"京东规格","power":"45W","cardName":"Cube 伸缩线"},{"id":"flow","name":"Flow三合一","group":6,"skuCount":3,"capacity":10000,"model":"PB33","spec":"三条 SKU 规格均为 10000mAh，标题标注 67W，规格栏另列 65W，未来大盘原图列 AVS 60W+67W。","price":558,"imageId":"jd-flow","note":"交接短称为 Flow 三合一，京东名称为「小云朵」。三条 SKU 的京东型号为 PB33，认证型号栏另列 PB20B，需以铭牌和对应证书复核。","referencePrice":558,"jdUrl":"https://item.jd.com/100342101915.html","jdDate":"2026-12-04","variants":[{"sku":"100342101915","price":558,"imageId":"jd-flow","label":"","model":"PB33","certModel":"PB20B","capacity":"10000mAh","weight":"300g","size":"长98mm 宽52mm 高40mm","listedWatts":"65W","wattHours":"37.5Wh","title":"图拉斯小云朵充电宝【新国标3C认证丨67W快充】三合一随心充充电宝自带插头可上飞机高铁适用苹果18华为"},{"sku":"100438578254","price":558,"imageId":"sku-100438578254","label":"","model":"PB33","certModel":"PB20B","capacity":"10000mAh","weight":"300g","size":"长98mm 宽52mm 高40mm","listedWatts":"65W","wattHours":"37.5Wh","title":"图拉斯小云朵充电宝【新国标3C认证丨67W快充】三合一随心充充电宝自带插头可上飞机高铁适用苹果18华为"},{"sku":"100342101937","price":558,"imageId":"sku-100342101937","label":"","model":"PB33","certModel":"PB20B","capacity":"10000mAh","weight":"300g","size":"长98mm 宽52mm 高40mm","listedWatts":"65W","wattHours":"37.5Wh","title":"图拉斯小云朵充电宝【新国标3C认证丨67W快充】三合一随心充充电宝自带插头可上飞机高铁适用苹果18华为"}],"standard":{"verified":true,"evidence":"三条京东 SKU 的页面均标注 GB 47372-2026。规格型号 PB33 与认证型号栏的差异见核对说明。"},"modelSource":"京东规格","power":"67W（标题）","cardName":"Flow 三合一"},{"id":"shell","name":"小贝壳Pro","group":7,"skuCount":3,"capacity":10000,"model":"PB50","spec":"10000mAh；最大输出45W；额定能量37.5Wh；额定容量6000mAh；75×54×41.7mm；223g","price":458,"imageId":"jd-shell","note":"京东规格确认 PB50、10000mAh 和 45W。6000mAh 为交接资料的额定容量记录。","referencePrice":458,"jdUrl":"https://item.jd.com/100337855697.html","jdDate":"2026-12-04","variants":[{"sku":"100337855697","price":458,"imageId":"jd-shell","label":"","model":"PB50","certModel":"PB50","capacity":"10000mAh","weight":"223g","size":"长75mm 宽54mm 高41.7mm","listedWatts":"45W","wattHours":"37.5Wh","title":"图拉斯充电宝小贝壳Pro【新国标3C认证丨AVS协议】可上飞机自带伸缩线小巧便携45W快充适用苹果18华为"},{"sku":"100337855695","price":458,"imageId":"sku-100337855695","label":"","model":"PB50","certModel":"PB50","capacity":"10000mAh","weight":"223g","size":"长75mm 宽54mm 高41.7mm","listedWatts":"45W","wattHours":"37.5Wh","title":"图拉斯充电宝小贝壳Pro【新国标3C认证丨AVS协议】可上飞机自带伸缩线小巧便携快充适用苹果18华为"},{"sku":"100337855661","price":458,"imageId":"sku-100337855661","label":"","model":"PB50","certModel":"PB50","capacity":"10000mAh","weight":"223g","size":"长75mm 宽54mm 高41.7mm","listedWatts":"45W","wattHours":"37.5Wh","title":"图拉斯充电宝小贝壳Pro【新国标3C认证丨AVS协议】可上飞机自带伸缩线小巧便携快充适用苹果18华为"}],"standard":{"verified":true,"evidence":"三条京东 SKU 均为 PB50，标题标注「新国标3C认证」。"},"modelSource":"京东规格","power":"45W","cardName":"小贝壳 Pro"},{"id":"magline","name":"新国标-磁吸单线","group":8,"skuCount":2,"capacity":10000,"model":"PB20E","spec":"10000mAh，磁吸无线充电，自带单线；京东规格栏列 22.5W。","price":398,"imageId":"jd-magline","note":"京东两条 SKU 的型号和认证型号均为 PB20E，与用户指定对标一致。","referencePrice":398,"jdUrl":"https://item.jd.com/100434659796.html","jdDate":"2026-12-04","variants":[{"sku":"100434659796","price":398,"imageId":"jd-magline","label":"","model":"PB20E","certModel":"PB20E","capacity":"10000mAh","weight":"195g","size":"长105mm 宽67mm 高15.4mm","listedWatts":"22.5W","wattHours":"37Wh","title":"图拉斯新款小云宝【新国标】磁吸充电宝3C认证可上飞机超薄自带线移动电源快充10000毫安适用苹果18华为"},{"sku":"100331356349","price":398,"imageId":"sku-100331356349","label":"","model":"PB20E","certModel":"PB20E","capacity":"10000mAh","weight":"195g","size":"长105mm 宽67mm 高15.4mm","listedWatts":"22.5W","wattHours":"37Wh","title":"图拉斯新款小云宝【新国标】磁吸充电宝3C认证可上飞机超薄自带线移动电源快充10000毫安适用苹果18华为"}],"standard":{"verified":true,"evidence":"两条京东 SKU 的页面均标注 GB 47372-2026，规格型号均为 PB20E。"},"modelSource":"京东规格","power":"22.5W","cardName":"新国标磁吸单线"},{"id":"magcloud","name":"新国标-磁吸小云宝","group":8,"skuCount":2,"capacity":10000,"model":"PB4E","spec":"10000mAh，磁吸无线快充；京东规格栏列 22.5W。","price":338,"imageId":"jd-magcloud","note":"两条京东 SKU 的型号和认证型号均为 PB4E。原候选 PB6C 在未来大盘保留为磁吸单线型号。","referencePrice":328,"jdUrl":"https://item.jd.com/100345192369.html","jdDate":"2026-12-04","variants":[{"sku":"100345192369","price":338,"imageId":"jd-magcloud","label":"","model":"PB4E","certModel":"PB4E","capacity":"10000mAh","weight":"188g","size":"长103.6mm 宽66.8mm 高15.4mm","listedWatts":"22.5W","wattHours":null,"title":"图拉斯【2026新国标认证】新款小云宝超薄磁吸式充电宝10000毫安便携无线快充可上飞机适用苹果18华为灰"},{"sku":"100456423556","price":338,"imageId":"sku-100456423556","label":"","model":"PB4E","certModel":"PB4E","capacity":"10000mAh","weight":"188g","size":"长103.6mm 宽66.8mm 高15.4mm","listedWatts":"22.5W","wattHours":null,"title":"图拉斯【2026新国标认证】新款小云宝超薄磁吸式充电宝10000毫安便携无线快充可上飞机适用苹果18华为银"}],"standard":{"verified":true,"evidence":"两条京东 SKU 的页面均标注 GB 47372-2026，规格型号均为 PB4E。"},"modelSource":"京东规格","power":"22.5W","cardName":"新国标磁吸小云宝"},{"id":"ice","name":"小冰充挂饰充电宝","group":9,"capacity":10000,"model":"PB30","spec":"10000mAh，自带双线，45W 快充。","variants":[{"sku":"100320715494","price":328,"imageId":"sku-100320715494","label":"","model":"PB30","certModel":"PB30","capacity":"10000mAh","weight":"256g","size":"长85mm 宽53mm 高39.5mm","listedWatts":"45W","wattHours":"36Wh","title":"图拉斯小冰充充电宝【45W快充】26年新款自带双线10000毫安3C认证可上飞机小巧便携移动电源适用苹果18白"},{"sku":"100319615332","price":368,"imageId":"sku-100319615332","label":"","model":"PB30","certModel":"PB30","capacity":"10000mAh","weight":"256g","size":"长85mm 宽53mm 高39.5mm","listedWatts":"45W","wattHours":"36Wh","title":"图拉斯小冰充充电宝【45W快充】26年新款自带双线10000毫安3C认证可上飞机小巧便携多口输出适用苹果18白"},{"sku":"100319615346","price":368,"imageId":"sku-100319615346","label":"","model":"PB30","certModel":"PB30","capacity":"10000mAh","weight":"256g","size":"长85mm 宽53mm 高39.5mm","listedWatts":"45W","wattHours":"36Wh","title":"图拉斯小冰充充电宝【45W快充】26年新款自带双线10000毫安3C认证可上飞机小巧便携移动电源适用苹果18白"}],"skuCount":3,"price":328,"imageId":"sku-100320715494","jdUrl":"https://item.jd.com/100320715494.html","jdDate":"2026-12-04","note":"三条京东 SKU 规格型号均为 PB30，容量 10000mAh、功率 45W。沿用清单的「小冰充挂饰充电宝」短称。","modelSource":"京东规格","power":"45W","cardName":"小冰充挂饰充电宝"},{"id":"pb8wired","name":"自带线充电宝20000-PB8","group":10,"capacity":20000,"model":"PB8","spec":"20000mAh，自带线，35W 快充。","variants":[{"sku":"100142226014","price":293,"imageId":"sku-100142226014","label":"","model":"PB8","certModel":"PB8","capacity":"20000mAh","weight":"363g","size":"长114mm 宽74mm 高27.8mm","listedWatts":"35W","wattHours":"77Wh","title":"图拉斯充电宝【3C认证可上飞机】20000毫安大容量自带线35W快充合金便携移动电源适用苹果18/华为安卓白"}],"skuCount":1,"price":293,"imageId":"sku-100142226014","jdUrl":"https://item.jd.com/100142226014.html","jdDate":"2026-12-04","note":"京东规格型号和认证型号均为 PB8，容量 20000mAh。未来大盘同型号原图为 10000mAh、磁吸单线。","modelSource":"京东规格","power":"35W","cardName":"自带线 20000mAh"}];
+const imageData={"jd-cube":"images/self-matrix/jd-cube.webp?v=d6764af68b68","jd-flow":"images/self-matrix/jd-flow.webp?v=6840458c312b","jd-magcloud":"images/self-matrix/jd-magcloud.webp?v=2796375e55f2","jd-magdual10":"images/self-matrix/jd-magdual10.webp?v=f844e3e20f9e","jd-magdual20":"images/self-matrix/jd-magdual20.webp?v=766efc467739","jd-magline":"images/self-matrix/jd-magline.webp?v=8a55685b2ff8","jd-pro10":"images/self-matrix/jd-pro10.webp?v=cc01cb5d0a70","jd-pro5":"images/self-matrix/jd-pro5.webp?v=6bd5a19d7ec6","jd-shell":"images/self-matrix/jd-shell.webp?v=66feb0d41789","jd-square20":"images/self-matrix/jd-square20.webp?v=7b70bda1562c","jd-wearable":"images/self-matrix/jd-wearable.webp?v=22bbbc39743f","sku-100142226014":"images/self-matrix/sku-100142226014.webp?v=dbc8f05a4dec","sku-100154642965":"images/self-matrix/sku-100154642965.webp?v=f8ecc7b29925","sku-100291129077":"images/self-matrix/sku-100291129077.webp?v=7d82037a20ac","sku-100316944945":"images/self-matrix/sku-100316944945.webp?v=89ed0847c574","sku-100319615332":"images/self-matrix/sku-100319615332.webp?v=4a74c831eef0","sku-100319615346":"images/self-matrix/sku-100319615346.webp?v=6b3b19a25d68","sku-100320715494":"images/self-matrix/sku-100320715494.webp?v=0cb53f7d7fad","sku-100326556163":"images/self-matrix/sku-100326556163.webp?v=b365c38f5865","sku-100331356349":"images/self-matrix/sku-100331356349.webp?v=287dc8f0315a","sku-100337855661":"images/self-matrix/sku-100337855661.webp?v=40afd1e09056","sku-100337855695":"images/self-matrix/sku-100337855695.webp?v=7fba5642b908","sku-100342085609":"images/self-matrix/sku-100342085609.webp?v=bbde73b0d5e6","sku-100342101937":"images/self-matrix/sku-100342101937.webp?v=2d58a87c09e1","sku-100355126996":"images/self-matrix/sku-100355126996.webp?v=fa55469bc4bc","sku-100379547160":"images/self-matrix/sku-100379547160.webp?v=0ae30ecb865f","sku-100416237272":"images/self-matrix/sku-100416237272.webp?v=17bee1b78d98","sku-100438578254":"images/self-matrix/sku-100438578254.webp?v=a8e26046c623","sku-100456423556":"images/self-matrix/sku-100456423556.webp?v=84926c1a9b1d"};
+const groups=[{name:'小云宝磁吸双线'},{name:'小云宝 Pro'},{name:'小 i 宝'},{name:'三合一随心充'},{name:'小方块'},{name:'Cube'},{name:'Flow'},{name:'小贝壳 Pro'},{name:'新国标磁吸'},{name:'小冰充'},{name:'自带线充电宝'}];
+const $=id=>document.getElementById(id);function esc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}function imageFor(d){return d.imageId?imageData[d.imageId]||'':''}
+function state(d) {
+  if (d.modelSource === '京东规格') return 'confirmed';
+  return d.model.includes('候选') ? 'candidate' : 'pending';
+}
+function photoMarkup(d){const src=imageFor(d);return src?`<img src="${src}" alt="${esc(d.name)}的产品图">`:'<span class="photo-placeholder">图片待核对</span>'}
+
+const modelDocs = {
+  "PB20": "https://lanhevip.feishu.cn/wiki/DvALwTFoFiNT9ik0JYlcTEmnnvn",
+  "PB20C": "https://lanhevip.feishu.cn/wiki/Yls7wa87fiAaEskI6PecQmGTnVO",
+  "PB27A": "https://lanhevip.feishu.cn/wiki/ZHImwqw2piQKkXkxw3cczAt1nrg",
+  "PB28": "https://lanhevip.feishu.cn/wiki/Yxsuwea89iq0ejkGKF5cFFfYnZe",
+  "PB32": "https://lanhevip.feishu.cn/wiki/UoZnwxUQPinPWNkaMvucgEINn9g",
+  "PB17D": "https://lanhevip.feishu.cn/wiki/ZKymw4x4ni3KaSkb3JicA181nyn",
+  "PB37": "https://lanhevip.feishu.cn/wiki/O1bBwwIDiii8gNkZsw6cnhYenBd",
+  "PB19B": "https://lanhevip.feishu.cn/wiki/PYnpwbYsVi1QOGk6AwvchyqXnJd",
+  "PB19D": "https://lanhevip.feishu.cn/wiki/JPj7wP9sDieM7ik90ZIc8pOInBh",
+  "PB31": "https://lanhevip.feishu.cn/wiki/XmuRwJaU9iTM69knGVycyIu0nGf",
+  "PB33": "https://lanhevip.feishu.cn/wiki/OYYGw3Y6vi61XfkFHlkcvaHFnQc",
+  "PB50": "https://lanhevip.feishu.cn/wiki/PYAFwDnNziuf24kh5iycqQMunif",
+  "PB20E": "https://lanhevip.feishu.cn/wiki/ZigbwsRDli8a3lkMqEzcR2YRnZd",
+  "PB4E": "https://lanhevip.feishu.cn/wiki/B7o4wwGAmigjAGkMM7JcqDr9nRg",
+  "PB30": "https://lanhevip.feishu.cn/wiki/Ah2jwVT9qiHqu1kjzstcPq8anue",
+  "PB8": "https://lanhevip.feishu.cn/wiki/E3CXwJp67iHfwIk18MWcK232nMe",
+};
+const directoryUrl = "https://lanhevip.feishu.cn/wiki/JCjTwIrc6izAdhkckYwcwL0kntS";
+function modelLabel(d) {
+  return d.model || '待核对';
+}
+function productPower(d) {
+  return d.power || '待核对';
+}
+function priceLabel(d) {
+  const prices = d.variants.map(v => v.price).filter(value => value != null);
+  if (!prices.length) {
+    return d.variants.length && d.variants.every(v => v.status === 'delisted') ? '已下架' : '价格待核对';
+  }
+  const min = Math.min(...prices);
+  const max = Math.max(...prices);
+  return min === max ? '¥' + min : '¥' + min + '–' + max;
+}
+const cardHeight = 106;
+const columnSpacing = 249;
+const priceScale = 1.92;
+const priceTop = 83;
+let selectedAxis = 'power';
+
+function plotPrice(product) {
+  return product.price ?? (product.referencePriceSource ? product.referencePrice : null);
+}
+
+function powerBucket(product) {
+  const powers = [...productPower(product).matchAll(/(\d+(?:\.\d+)?)\s*W/g)].map(match => Number(match[1]));
+  return powers.length ? Math.max(...powers) : null;
+}
+
+function chartColumns() {
+  if (selectedAxis === 'series') {
+    return groups.map((group, index) => ({name: group.name, products: data.filter(d => d.group === index)}));
+  }
+  const byPower = new Map();
+  for (const product of data) {
+    const bucket = powerBucket(product);
+    if (!byPower.has(bucket)) byPower.set(bucket, []);
+    byPower.get(bucket).push(product);
+  }
+  return [...byPower.entries()]
+    .sort(([a], [b]) => (a ?? Infinity) - (b ?? Infinity))
+    .map(([power, products]) => ({name: power == null ? '功率待核对' : `${power}W`, products}));
+}
+
+function productCard(product) {
+  const card = document.createElement('div');
+  card.className = 'card ' + state(product);
+  card.tabIndex = 0;
+  card.setAttribute('role', 'button');
+  card.setAttribute('aria-label', product.name + '，查看参数与文档');
+  const delisted = product.variants.length && product.variants.every(item => item.status === 'delisted');
+  const hasReference = product.price == null && plotPrice(product) != null;
+  const price = hasReference ? `¥${product.referencePrice}` : priceLabel(product);
+  const watts = productPower(product).match(/\d+(?:\.\d+)?(?=\s*W)/g) || [];
+  const compactPower = watts.length ? watts.join('/') + 'W' : '功率待核对';
+  const priceClass = hasReference ? 'reference' : product.price == null ? 'unknown' : '';
+  card.innerHTML = `
+    ${product.standard?.verified ? '<span class="standard-badge" title="新国标" aria-label="新国标">新</span>' : ''}
+    <div class="photo">${photoMarkup(product)}</div>
+    <div class="card-main">
+      <div class="card-name" title="${esc(product.name)}">${esc(product.cardName || product.name)}</div>
+      <div class="card-meta"><span class="card-model" title="型号 ${esc(modelLabel(product))}">${esc(modelLabel(product))}</span>
+        ${delisted ? '<span class="card-status">已下架</span>' : ''}
+      </div>
+      <div class="card-bottom"><span class="card-power ${watts.length ? '' : 'unknown'}" title="功率 ${esc(productPower(product))}">${esc(compactPower)}</span>
+        <b class="card-price ${priceClass}">${hasReference ? '<span class="reference-label">参考</span>' : ''}${esc(!hasReference && delisted ? '—' : price)}</b>
+      </div>
+    </div>`;
+  card.onclick = () => openDetail(product);
+  card.onkeydown = event => {
+    if (event.key !== 'Enter' && event.key !== ' ') return;
+    event.preventDefault();
+    openDetail(product);
+  };
+  return card;
+}
+
+function render() {
+  const plot = $('plot');
+  const chart = $('chart');
+  plot.replaceChildren();
+  chart.querySelectorAll('.grid,.ytick').forEach(mark => mark.remove());
+  const prices = data.map(plotPrice).filter(value => value != null);
+  const topPrice = Math.ceil(Math.max(600, ...prices) / 100) * 100;
+  const bottomPrice = Math.floor(Math.min(200, ...prices) / 100) * 100;
+  const topInset = Math.max(priceTop, 67 + cardHeight / 2 - (topPrice - Math.max(...prices)) * priceScale);
+  const priceY = price => topInset + (topPrice - price) * priceScale;
+  const unknownY = priceY(bottomPrice) + 98;
+
+  function markPrice(label, y) {
+    const tick = document.createElement('div');
+    tick.className = 'ytick';
+    tick.textContent = label;
+    tick.style.top = `${y}px`;
+    const line = document.createElement('div');
+    line.className = 'grid';
+    line.style.top = `${y}px`;
+    chart.append(tick, line);
+  }
+
+  for (let tick = topPrice; tick >= bottomPrice; tick -= 100) markPrice(tick, priceY(tick));
+  const hasUnpriced = data.some(product => plotPrice(product) == null);
+  if (hasUnpriced) markPrice('待核价', unknownY);
+  const lastCard = hasUnpriced ? unknownY : priceY(Math.min(...prices));
+  const bottom = Math.max(priceY(bottomPrice) + 16, lastCard + cardHeight / 2);
+  chart.style.height = `${bottom + 17}px`;
+
+  const query = $('search').value.trim().toLowerCase();
+  let plotWidth = 0;
+  for (const column of chartColumns()) {
+    const group = document.createElement('div');
+    group.className = 'group';
+    const heading = document.createElement('div');
+    heading.className = 'group-name';
+    heading.textContent = column.name;
+    group.append(heading);
+    const laneEnds = [];
+    const entries = [...column.products].sort((a, b) => (plotPrice(b) ?? -Infinity) - (plotPrice(a) ?? -Infinity));
+    for (const product of entries) {
+      const price = plotPrice(product);
+      const y = (price == null ? unknownY : priceY(price)) - cardHeight / 2;
+      const reusableLane = laneEnds.findIndex(end => end + 8 <= y);
+      const lane = reusableLane < 0 ? laneEnds.length : reusableLane;
+      laneEnds[lane] = y + cardHeight;
+      const card = productCard(product);
+      card.style.left = `${7 + lane * columnSpacing}px`;
+      card.style.top = `${y}px`;
+      const searchable = [product.name, product.cardName, product.model, product.spec, productPower(product), ...product.variants.map(item => item.sku)];
+      card.hidden = !!query && !searchable.join(' ').toLowerCase().includes(query);
+      group.append(card);
+    }
+    const width = Math.max(1, laneEnds.length) * columnSpacing + 5;
+    group.style.width = `${width}px`;
+    plotWidth += width;
+    plot.append(group);
+  }
+  $('sheet').style.width = `${plotWidth + 94 + 42}px`;
+  $('xaxis').textContent = selectedAxis === 'power' ? '功率档位 / W →' : '产品系列 →';
+  $('axisNote').hidden = selectedAxis !== 'power';
+  $('summary').textContent = `${data.length} 个品 · ${data.reduce((count, d) => count + d.variants.length, 0)} 条 SKU · ${data.filter(d => d.price != null).length} 个品已核对京东标价`;
+}
+function openDetail(d) {
+  $('detailTitle').textContent = d.name;
+  const gallery = $('skuPhotos');
+  gallery.replaceChildren();
+  const productRows = [
+    ['所属系列', groups[d.group].name],
+    ['SKU 数量', d.variants.length + ' 条'],
+    ['产品型号', modelLabel(d)],
+    ['产品功率', productPower(d)],
+    ['详细参数', d.spec],
+  ];
+  if (d.variants.length > 1) productRows.push(['全品标价', priceLabel(d)]);
+  if (d.standard) {
+    productRows.push(['国标核对', d.standard.evidence]);
+  }
+  productRows.push(['核对说明', d.note]);
+
+  for (const item of d.variants) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.dataset.sku = item.sku;
+    const delisted = item.status === 'delisted';
+    const price = item.price == null ? (delisted ? '下架页面无标价' : '待核对') : '¥' + item.price;
+    const reference = item.price == null && d.referencePrice != null ? '¥' + d.referencePrice : '';
+    const label = [item.sku, item.model, item.label, delisted ? '已下架' : price, reference ? '参考 ' + reference : ''].filter(Boolean).join(' · ');
+    button.innerHTML = `<img src="${imageData[item.imageId]}" alt=""><span>${esc(label)}</span>`;
+    button.setAttribute('aria-pressed', 'false');
+    button.onclick = () => {
+      for (const other of gallery.children) other.setAttribute('aria-pressed', String(other === button));
+      $('detailPhoto').innerHTML = photoMarkup({...d, imageId: item.imageId});
+      $('photoSource').textContent = '京东自营主图 · ' + label;
+      const documentUrl = Object.hasOwn(modelDocs, item.model) ? modelDocs[item.model] : null;
+      const documentLink = documentUrl
+        ? `<a data-document-model="${esc(item.model)}" href="${esc(documentUrl)}" target="_blank" rel="noopener">${esc(item.model)} 飞书产品资料</a>`
+        : `<p class="doc-missing">${esc(item.model || '该型号')} 的专用飞书资料待补</p>`;
+      $('docLinks').innerHTML = `<a id="selectedSkuLink" href="https://item.jd.com/${esc(item.sku)}.html" target="_blank" rel="noopener">打开当前京东 SKU</a>
+        ${documentLink}
+        <a href="${esc(directoryUrl)}" target="_blank" rel="noopener">飞书培训资料目录</a>`;
+      const skuRows = [
+        ['当前 SKU', item.sku],
+        ['京东标价', price],
+        ['京东核对日期', d.jdDate || '待核对'],
+        ['京东型号', item.model || '待核对'],
+        ['京东认证型号栏', item.certModel || '待核对'],
+        ['电池容量', item.capacity || '待核对'],
+        ['京东规格栏（W）', item.listedWatts || '待核对'],
+      ];
+      if (item.title) skuRows.push(['京东商品标题', item.title]);
+      if (item.wattHours) skuRows.push(['京东规格栏（Wh）', item.wattHours]);
+      if (item.size) skuRows.push(['尺寸', item.size]);
+      if (item.weight) skuRows.push(['净重', item.weight]);
+      if (item.label) skuRows.push(['商品标题功率', item.label]);
+      if (delisted) skuRows.splice(2, 0, ['销售状态', '已下架']);
+      if (reference) skuRows.splice(2, 0, ['参考价', reference + (d.referencePriceSource ? `（${d.referencePriceSource}）` : '')]);
+      $('details').innerHTML = [...skuRows, ...productRows].map(([key, value]) =>
+        `<dt>${esc(key)}</dt><dd>${esc(value)}</dd>`
+      ).join('');
+    };
+    gallery.appendChild(button);
+  }
+  const searchedSku = $('search').value.trim();
+  const selected = [...gallery.children].find(button => button.dataset.sku === searchedSku);
+  (selected || gallery.firstElementChild).click();
+  $('dialog').showModal();
+}
+$('close').onclick=()=>$('dialog').close();$('dialog').onclick=e=>{if(e.target.id==='dialog')e.target.close()};$('search').oninput=render;
+const viewer = document.getElementById('viewer');
+  const stage = document.getElementById('stage');
+  const sheet = document.getElementById('sheet');
+  const zoomRange = document.getElementById('range');
+  let zoom = 1;
+  let fitMode = true;
+
+  function setZoom(value, fit = false) {
+    zoom = Math.max(0.05, Math.min(4, value));
+    fitMode = fit;
+    sheet.style.transform = `scale(${zoom})`;
+    stage.style.width = Math.ceil(sheet.offsetWidth * zoom) + 'px';
+    stage.style.height = Math.ceil(sheet.offsetHeight * zoom) + 'px';
+    const percent = Math.round(zoom * 100);
+    zoomRange.value = percent;
+    document.getElementById('zoomLabel').textContent = percent + '%';
+  }
+
+  function fitWindow() {
+    if (viewer.hidden || !viewer.clientWidth) return;
+    const style = getComputedStyle(viewer);
+    const availableWidth = viewer.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight);
+    const availableHeight = viewer.clientHeight - parseFloat(style.paddingTop) - parseFloat(style.paddingBottom);
+    const scale = Math.min(availableWidth / sheet.offsetWidth, availableHeight / sheet.offsetHeight);
+    setZoom(Math.floor(100 * scale) / 100, true);
+    viewer.scrollLeft = 0;
+    viewer.scrollTop = 0;
+  }
+
+  document.getElementById('minus').onclick = () => setZoom(zoom - 0.1);
+  document.getElementById('plus').onclick = () => setZoom(zoom + 0.1);
+  zoomRange.oninput = event => setZoom(Number(event.target.value) / 100);
+  document.getElementById('fit').onclick = fitWindow;
+  document.getElementById('reset').onclick = () => setZoom(1);
+  new ResizeObserver(() => { if (fitMode) fitWindow(); }).observe(viewer);
+
+  document.addEventListener('keydown', event => {
+    if (viewer.hidden || event.ctrlKey || event.altKey || event.metaKey ||
+        event.target instanceof Element && event.target.closest('input,textarea,[contenteditable],dialog')) return;
+    switch (event.key) {
+      case '+':
+      case '=':
+        setZoom(zoom + 0.1);
+        break;
+      case '-':
+        setZoom(zoom - 0.1);
+        break;
+      case '0':
+        fitWindow();
+        break;
+      default:
+        return;
+    }
+    event.preventDefault();
+  });
+
+  let drag=null,suppressClick=false;viewer.addEventListener('dragstart',e=>e.preventDefault());viewer.addEventListener('pointerdown',e=>{if(e.button!==0||e.pointerType==='touch')return;drag={id:e.pointerId,x:e.clientX,y:e.clientY,left:viewer.scrollLeft,top:viewer.scrollTop,moved:false}});viewer.addEventListener('pointermove',e=>{if(!drag||e.pointerId!==drag.id)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;if(!drag.moved&&Math.abs(dx)+Math.abs(dy)>5){drag.moved=true;viewer.setPointerCapture(e.pointerId);viewer.classList.add('dragging')}if(drag.moved){viewer.scrollLeft=drag.left-dx;viewer.scrollTop=drag.top-dy}});function finishDrag(e){if(!drag||e.pointerId!==drag.id)return;suppressClick=drag.moved;drag=null;viewer.classList.remove('dragging');if(viewer.hasPointerCapture(e.pointerId))viewer.releasePointerCapture(e.pointerId);setTimeout(()=>suppressClick=false,0)}viewer.addEventListener('pointerup',finishDrag);viewer.addEventListener('pointercancel',finishDrag);viewer.addEventListener('click',e=>{if(suppressClick){e.preventDefault();e.stopPropagation();suppressClick=false}},true);
+for (const option of document.querySelectorAll('[data-axis]')) {
+  option.onclick = () => {
+    selectedAxis = option.dataset.axis;
+    for (const button of document.querySelectorAll('[data-axis]')) {
+      button.setAttribute('aria-pressed', String(button === option));
+    }
+    render();
+    fitWindow();
+  };
+}
+render();fitWindow();
+</script>
+</body>
+</html>
