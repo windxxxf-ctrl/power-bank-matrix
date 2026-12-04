@@ -30,8 +30,13 @@ const certificationCatalog = [
         "sku": "100142226014"
       }
     ],
-    "number": "",
-    "evidence": "整机证书编号待核"
+    "number": "2024180914056529",
+    "evidence": "威凯证书原件",
+    "status": "实时状态待核",
+    "issued": "2024-06-28",
+    "expires": "2029-06-27",
+    "standard": "GB 4943.1-2022 · GB 31241-2022",
+    "publicSource": "https://ccc.cvc.org.cn/CVCCertSearch.aspx"
   },
   {
     "category": "powerbank",
