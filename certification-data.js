@@ -14,8 +14,12 @@ const certificationCatalog = [
         "sku": "100319615346"
       }
     ],
-    "number": "",
-    "evidence": "整机证书编号待核"
+    "number": "2026180914079787",
+    "evidence": "证书原件",
+    "issued": "",
+    "expires": "",
+    "standard": "",
+    "publicSource": ""
   },
   {
     "category": "powerbank",
@@ -95,8 +99,12 @@ const certificationCatalog = [
         "sku": "100326556163"
       }
     ],
-    "number": "",
-    "evidence": "整机证书编号待核"
+    "number": "2026180914080958",
+    "evidence": "证书原件",
+    "issued": "2026-02-09",
+    "expires": "2030-12-02",
+    "standard": "GB 4943.1-2022",
+    "publicSource": ""
   },
   {
     "category": "powerbank",
@@ -152,9 +160,9 @@ const certificationCatalog = [
     ],
     "number": "2025010914817384",
     "evidence": "证书原件",
-    "issued": "",
-    "expires": "",
-    "standard": "",
+    "issued": "2025-10-11",
+    "expires": "2030-07-03",
+    "standard": "GB 31241-2022",
     "publicSource": ""
   },
   {
@@ -337,8 +345,12 @@ const certificationCatalog = [
         "verifyVariant": false
       }
     ],
-    "number": "",
-    "evidence": "整机证书编号待核"
+    "number": "2025010907837453",
+    "evidence": "证书原件",
+    "issued": "",
+    "expires": "",
+    "standard": "",
+    "publicSource": ""
   },
   {
     "category": "charger",
