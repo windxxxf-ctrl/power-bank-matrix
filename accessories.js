@@ -14,7 +14,7 @@ document.getElementById('help').textContent = isCable
   ? '选线时分别看两端接口、功率、传输和视频规格。页面所列为已整理的店铺 SKU，颜色、线长和地区库存以京东选中规格为准。'
   : '单口最高功率与多口同时功率按各自标示读取。页面所列为已整理的店铺 SKU，协议、套装及地区库存以京东选中规格与实物铭牌为准。';
 
-const connectorChoices = isCable ? ['USB-C', 'Lightning', 'USB-A', '多头'] : ['USB-C', 'USB-A', '多口', 'Apple Watch'];
+const connectorChoices = isCable ? ['USB-C', 'Lightning', 'USB-A', '多头', 'Apple Watch'] : ['USB-C', 'USB-A', '多口', 'Apple Watch'];
 for (const choice of connectorChoices) {
   if (rows.some(row => row.tags.includes(choice))) connector.add(new Option(choice, choice));
 }

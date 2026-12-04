@@ -28,6 +28,10 @@ const accessoryCatalog = {
         {
           "sku": "100355706020",
           "label": "白色 · 另一规格"
+        },
+        {
+          "sku": "100280743372",
+          "label": "橙色 · 线长按选项"
         }
       ],
       "image": "https://img30.360buyimg.com/n5/jfs/t1/550643/22/8410/2903046/6ae462deF5dff1eb8/008366c66c415157.png",
@@ -51,6 +55,38 @@ const accessoryCatalog = {
         {
           "sku": "100264530391",
           "label": "白色 · 另一规格"
+        },
+        {
+          "sku": "100403929972",
+          "label": "款式见京东"
+        },
+        {
+          "sku": "100403930004",
+          "label": "款式见京东"
+        },
+        {
+          "sku": "100403929914",
+          "label": "款式见京东"
+        },
+        {
+          "sku": "100310873589",
+          "label": "款式见京东"
+        },
+        {
+          "sku": "100264530377",
+          "label": "橙色"
+        },
+        {
+          "sku": "100352951890",
+          "label": "橙色 · 另一规格"
+        },
+        {
+          "sku": "100264530375",
+          "label": "粉色"
+        },
+        {
+          "sku": "100352951878",
+          "label": "粉色 · 另一规格"
         }
       ],
       "image": "https://img30.360buyimg.com/n5/jfs/t1/589546/21/6840/179826/6b0698d4Fc02a42c2/008346546583b219.jpg",
@@ -85,6 +121,10 @@ const accessoryCatalog = {
         {
           "sku": "100331322183",
           "label": "银白色 · 2m"
+        },
+        {
+          "sku": "100205442515",
+          "label": "粉色 · 双 USB-C"
         }
       ],
       "image": "https://img30.360buyimg.com/n5/jfs/t1/555453/21/5255/294227/6ae49fddF3f46598e/0083465465ded1c1.png",
@@ -105,6 +145,10 @@ const accessoryCatalog = {
         {
           "sku": "100272481692",
           "label": "白色"
+        },
+        {
+          "sku": "100205442491",
+          "label": "粉色 · Lightning"
         }
       ],
       "image": "https://img30.360buyimg.com/n5/jfs/t1/555453/21/5255/294227/6ae49fddF3f46598e/0083465465ded1c1.png",
@@ -144,9 +188,114 @@ const accessoryCatalog = {
         {
           "sku": "100227286932",
           "label": "白色"
+        },
+        {
+          "sku": "100227286926",
+          "label": "黑色 · 硅胶"
         }
       ],
       "image": "https://img30.360buyimg.com/n5/jfs/t1/567817/13/2472/305367/6ae4cadbF3da8194c/00832582587dcfb7.png",
+      "note": ""
+    },
+    {
+      "name": "冰透线（其他规格）",
+      "connection": "接头按选项",
+      "power": "按选中规格",
+      "tags": [
+        "冰透线",
+        "悦芯lite"
+      ],
+      "details": "与同系列通用标题共用展示。下单前确认两端接口、线长和端口最高档。",
+      "variants": [
+        {
+          "sku": "100434608624",
+          "label": "款式见京东"
+        },
+        {
+          "sku": "100434608622",
+          "label": "款式见京东"
+        }
+      ],
+      "image": null,
+      "note": ""
+    },
+    {
+      "name": "抱抱线",
+      "connection": "USB-C 设备用",
+      "power": "按选中规格",
+      "tags": [
+        "USB-C",
+        "磁吸",
+        "编织",
+        "1m",
+        "1米"
+      ],
+      "details": "磁吸用于线身收纳。1 米款有单独的商品标题，其他版本的功率、长度和传输规格按选中款查看。",
+      "variants": [
+        {
+          "sku": "100447262838",
+          "label": "1m"
+        },
+        {
+          "sku": "100337874981",
+          "label": "磁吸自收纳"
+        },
+        {
+          "sku": "100447262924",
+          "label": "磁吸编织"
+        }
+      ],
+      "image": null,
+      "note": ""
+    },
+    {
+      "name": "Apple Watch 磁吸充电线",
+      "connection": "Apple Watch 磁吸端",
+      "power": "按手表型号",
+      "tags": [
+        "Apple Watch",
+        "磁吸",
+        "手表"
+      ],
+      "details": "专用于支持的 Apple Watch，手表快充条件和供电端规格看具体商品页。",
+      "variants": [
+        {
+          "sku": "100285653095",
+          "label": "白色"
+        },
+        {
+          "sku": "100285653139",
+          "label": "蓝色"
+        },
+        {
+          "sku": "100285653137",
+          "label": "粉色"
+        }
+      ],
+      "image": null,
+      "note": ""
+    },
+    {
+      "name": "小飞盘 Apple Watch 充电线",
+      "connection": "Apple Watch 磁吸端",
+      "power": "按手表型号",
+      "tags": [
+        "Apple Watch",
+        "磁吸",
+        "手表"
+      ],
+      "details": "带专用手表磁吸端，具体适用型号与是否能进快速充电档按商品规格核对。",
+      "variants": [
+        {
+          "sku": "100390373458",
+          "label": "白色"
+        },
+        {
+          "sku": "100390373514",
+          "label": "粉色"
+        }
+      ],
+      "image": null,
       "note": ""
     }
   ],
@@ -175,6 +324,18 @@ const accessoryCatalog = {
         {
           "sku": "100326424101",
           "label": "勃艮第红 · 1.2m 套装"
+        },
+        {
+          "sku": "100398871264",
+          "label": "款式见京东"
+        },
+        {
+          "sku": "100398871282",
+          "label": "款式见京东"
+        },
+        {
+          "sku": "100304907209",
+          "label": "款式见京东"
         }
       ],
       "image": "https://img30.360buyimg.com/n5/jfs/t1/557079/24/10697/2876605/6af1644bFd9706f10/00835dc5dcac6c21.png",
@@ -216,6 +377,18 @@ const accessoryCatalog = {
         {
           "sku": "100306904555",
           "label": "勃艮第红 · 1.2m 套装"
+        },
+        {
+          "sku": "100314853222",
+          "label": "款式见京东"
+        },
+        {
+          "sku": "100326418342",
+          "label": "款式见京东"
+        },
+        {
+          "sku": "100244619163",
+          "label": "款式见京东"
         }
       ],
       "image": "https://img30.360buyimg.com/n5/jfs/t1/586770/14/641/67666/6af27362F167ba125/0083320320c0bc92.jpg",
@@ -240,6 +413,18 @@ const accessoryCatalog = {
         {
           "sku": "100200931615",
           "label": "白色 · 1.2m 套装"
+        },
+        {
+          "sku": "100265724340",
+          "label": "白色 · 2m 套装"
+        },
+        {
+          "sku": "100265724314",
+          "label": "橙色 · 1.2m 套装"
+        },
+        {
+          "sku": "100200931597",
+          "label": "橙色 · 单头"
         }
       ],
       "image": "https://img30.360buyimg.com/n5/jfs/t1/514891/4/9717/86226/6aa0f312F6a225b40/008332032002c6eb.png",
@@ -272,6 +457,14 @@ const accessoryCatalog = {
         {
           "sku": "100306920935",
           "label": "勃艮第红 · 款式见京东"
+        },
+        {
+          "sku": "100316349103",
+          "label": "标 60W · 款式见京东"
+        },
+        {
+          "sku": "100412144056",
+          "label": "标 60W · 款式见京东"
         }
       ],
       "image": null,
@@ -324,6 +517,10 @@ const accessoryCatalog = {
         {
           "sku": "100281331936",
           "label": "白色 · 1.2m 套装"
+        },
+        {
+          "sku": "100281331982",
+          "label": "款式见京东"
         }
       ],
       "image": "https://img30.360buyimg.com/n5/jfs/t1/378654/21/11559/275248/694ed2f1Fece798fb/ed45b2ac73875ea8.png",
@@ -357,6 +554,18 @@ const accessoryCatalog = {
         {
           "sku": "100398884478",
           "label": "勃艮第红 · 60W 套装"
+        },
+        {
+          "sku": "100436434922",
+          "label": "标 60W · 套装"
+        },
+        {
+          "sku": "100453320862",
+          "label": "标 60W · 套装"
+        },
+        {
+          "sku": "100257631053",
+          "label": "标题标 60W · 规格见京东"
         }
       ],
       "image": "https://img30.360buyimg.com/n5/jfs/t1/572534/26/10182/190101/6afbcdcfF979cb52d/00835a05a0bce7e3.jpg",
@@ -464,10 +673,114 @@ const accessoryCatalog = {
         {
           "sku": "100428119190",
           "label": "飒飒蓝"
+        },
+        {
+          "sku": "100303727365",
+          "label": "酷酷黑 · 标 45W"
         }
       ],
       "image": "https://img30.360buyimg.com/n5/jfs/t1/582917/39/15075/210403/6b06835fF9d813314/00834e64e6074cb7.jpg",
       "note": "商品标题与不同批次标示有差异，45W/60W 以所购 SKU 和铭牌为准。"
+    },
+    {
+      "name": "小冰块 X",
+      "connection": "端口按选项",
+      "power": "60W 商品标示",
+      "tags": [
+        "60W",
+        "AVS",
+        "小冰块X"
+      ],
+      "details": "公开商品标题标 60W 和 AVS，具体端口档位按所购规格与实物铭牌核对。",
+      "variants": [
+        {
+          "sku": "100314798137",
+          "label": "款式见京东"
+        },
+        {
+          "sku": "100409818072",
+          "label": "款式见京东"
+        }
+      ],
+      "image": null,
+      "note": ""
+    },
+    {
+      "name": "小冰块 Lite",
+      "connection": "充电头套装",
+      "power": "按选中规格",
+      "tags": [
+        "小冰块lite",
+        "2m",
+        "套装"
+      ],
+      "details": "商品标题含充电器与 2 米线，选购时查看该 SKU 的充电器功率和接头。",
+      "variants": [
+        {
+          "sku": "100254238184",
+          "label": "2m 套装"
+        }
+      ],
+      "image": null,
+      "note": ""
+    },
+    {
+      "name": "小冰块 Pro 35W",
+      "connection": "端口按选项",
+      "power": "35W 商品标示",
+      "tags": [
+        "35W",
+        "小冰块pro"
+      ],
+      "details": "35W 款与 45W 和 60W AVS 款的端口档位分别核对。",
+      "variants": [
+        {
+          "sku": "100142956512",
+          "label": "白色"
+        }
+      ],
+      "image": null,
+      "note": ""
+    },
+    {
+      "name": "小冰芯 Turbo",
+      "connection": "端口按选项",
+      "power": "45W 系列标示",
+      "tags": [
+        "45W",
+        "40W",
+        "小冰芯Turbo"
+      ],
+      "details": "商品标题同时出现 45W 和 40W 套装字样，具体额定和搭配以下单规格与铭牌为准。",
+      "variants": [
+        {
+          "sku": "100147767228",
+          "label": "款式见京东"
+        }
+      ],
+      "image": null,
+      "note": ""
+    },
+    {
+      "name": "小云团 MAX 桌面充电站",
+      "connection": "自带 USB-C 伸缩线",
+      "power": "150W 商品标示",
+      "tags": [
+        "USB-C",
+        "150W",
+        "AVS",
+        "桌面充电站",
+        "伸缩线"
+      ],
+      "details": "桌面多设备供电产品。端口最高值与同时总功率各按对应档位核对。",
+      "variants": [
+        {
+          "sku": "100439383274",
+          "label": "款式见京东"
+        }
+      ],
+      "image": null,
+      "note": ""
     }
   ]
 };
