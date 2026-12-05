@@ -84,9 +84,9 @@ const certificationCatalog = [
     ],
     "number": "2026010914887297",
     "evidence": "证书原件",
-    "issued": "",
-    "expires": "",
-    "standard": "",
+    "issued": "2026-08-14",
+    "expires": "2031-05-28",
+    "standard": "GB 47372-2026",
     "publicSource": ""
   },
   {
