@@ -811,7 +811,7 @@ const accessoryCatalog = {
         "CQ23A",
         "USB-A"
       ],
-      "details": "用于支持相应 USB-C 受电档的设备。三个端口同时连接时按组合分配，使用超过 60W 的 USB PD 档位需配适配的 5A 线材。",
+      "details": "USB-C 单口 PD 最高 100W（20V/5A），设备须支持该档，并搭配 5A 电子标记线。3A 线在 20V 档上限 60W，多口同时使用时按组合分配。",
       "variants": [
         {
           "sku": "100281331952",
