@@ -292,6 +292,36 @@ const certificationCatalog = [
     "publicSource": ""
   },
   {
+    "category": "powerbank",
+    "model": "PB21",
+    "name": "鹅卵石 YOGA 系列伸缩线",
+    "variants": [],
+    "number": "2025180914067137",
+    "evidence": "威凯整机证书原件",
+    "status": "实时状态待核",
+    "issued": "2025-03-19",
+    "expires": "2030-01-16",
+    "standard": "GB 4943.1-2022 · GB 31241-2022",
+    "publicSource": "https://ccc.cvc.org.cn/CVCCertSearch.aspx"
+  },
+  {
+    "category": "powerbank",
+    "model": "PB40",
+    "name": "鹅卵石 Pro",
+    "variants": [
+      {
+        "sku": "100332475979"
+      }
+    ],
+    "number": "2026010914897300",
+    "evidence": "CQC 整机证书原件",
+    "status": "实时状态待核",
+    "issued": "2026-09-24",
+    "expires": "2031-07-07",
+    "standard": "GB 47372-2026 · GB 31241-2022 · GB 4943.1-2022",
+    "publicSource": "https://webdata.cqccms.com.cn/webdata/query/CCCCerti.do"
+  },
+  {
     "category": "charger",
     "model": "CQ36",
     "name": "小冰充 Ultra（屏显）",
