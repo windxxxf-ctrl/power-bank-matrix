@@ -23,6 +23,23 @@ const certificationCatalog = [
   },
   {
     "category": "powerbank",
+    "model": "PB6",
+    "name": "小云宝自带线 10000mAh",
+    "variants": [
+      {
+        "sku": "100313251020"
+      }
+    ],
+    "number": "2024180914054199",
+    "evidence": "威凯整机证书原件",
+    "status": "实时状态待核",
+    "issued": "2024-05-09",
+    "expires": "2029-05-08",
+    "standard": "GB 4943.1-2022 · GB 31241-2022",
+    "publicSource": "https://ccc.cvc.org.cn/CVCCertSearch.aspx"
+  },
+  {
+    "category": "powerbank",
     "model": "PB8",
     "name": "小云宝自带线 20000mAh",
     "variants": [
