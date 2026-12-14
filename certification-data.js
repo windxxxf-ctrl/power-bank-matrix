@@ -92,6 +92,26 @@ const certificationCatalog = [
   },
   {
     "category": "powerbank",
+    "model": "PB20D",
+    "name": "小云宝新国标磁吸双线",
+    "variants": [
+      {
+        "sku": "100344634351"
+      },
+      {
+        "sku": "100344634369"
+      }
+    ],
+    "number": "2026010914890997",
+    "evidence": "CQC 整机证书原件",
+    "status": "实时状态待核",
+    "issued": "2026-08-31",
+    "expires": "2031-05-28",
+    "standard": "GB 47372-2026 · GB 4943.1-2022 · GB 31241-2022",
+    "publicSource": "https://webdata.cqccms.com.cn/webdata/query/CCCCerti.do"
+  },
+  {
+    "category": "powerbank",
     "model": "PB27A",
     "name": "小云宝 Pro 5000mAh",
     "variants": [
