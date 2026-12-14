@@ -54,7 +54,7 @@ function tableRow(entry) {
     list.append(li);
   }
   details.append(list);
-  variantsCell.append(details);
+  variantsCell.append(entry.variants.length ? details : textElement('span', '自营 SKU 待核', 'note'));
   row.append(textElement('td', entry.model, 'version'), name, cert, variantsCell);
   return row;
 }

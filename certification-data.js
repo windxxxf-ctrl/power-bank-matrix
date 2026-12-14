@@ -176,6 +176,19 @@ const certificationCatalog = [
   },
   {
     "category": "powerbank",
+    "model": "PB19",
+    "name": "小方块自带双线 10000mAh",
+    "variants": [],
+    "number": "2025300914000003",
+    "evidence": "深圳检测院（SMQ）整机证书原件",
+    "status": "实时状态待核",
+    "issued": "2025-01-13",
+    "expires": "2029-12-05",
+    "standard": "GB 4943.1-2022 · GB 31241-2022",
+    "publicSource": "https://cx.cnca.cn/CertECloud/result/skipResultList"
+  },
+  {
+    "category": "powerbank",
     "model": "PB19D",
     "name": "小方块 20000mAh 双线",
     "variants": [
