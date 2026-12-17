@@ -143,9 +143,10 @@ const certificationCatalog = [
     ],
     "number": "2026180914080958",
     "evidence": "证书原件",
+    "status": "实时状态待核",
     "issued": "2026-02-09",
     "expires": "2030-12-02",
-    "standard": "GB 4943.1-2022",
+    "standard": "GB 4943.1-2022、GB 31241-2022",
     "publicSource": ""
   },
   {
