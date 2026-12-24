@@ -112,6 +112,23 @@ const certificationCatalog = [
   },
   {
     "category": "powerbank",
+    "model": "PB17D",
+    "name": "三合一随心充 10000mAh",
+    "variants": [
+      {
+        "sku": "100316944945"
+      }
+    ],
+    "number": "2026010914891727",
+    "evidence": "CQC 整机证书原件及附页",
+    "status": "实时状态待核",
+    "issued": "2026-09-04",
+    "expires": "2031-04-26",
+    "standard": "GB 31241-2022、GB 47372-2026、GB 4943.1-2022、GB/T 9254.1-2021、GB 17625.1-2022（A类）",
+    "publicSource": ""
+  },
+  {
+    "category": "powerbank",
     "model": "PB27A",
     "name": "小云宝 Pro 5000mAh",
     "variants": [
