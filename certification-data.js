@@ -76,6 +76,19 @@ const certificationCatalog = [
   },
   {
     "category": "powerbank",
+    "model": "PB20-1",
+    "name": "小云宝磁吸双线 10000mAh 迭代版",
+    "variants": [],
+    "number": "2025180914077302",
+    "evidence": "威凯整机证书原件 · 按实物铭牌核对版次",
+    "status": "实时状态待核",
+    "issued": "2025-11-17",
+    "expires": "2030-08-24",
+    "standard": "GB 4943.1-2022、GB 31241-2022",
+    "publicSource": ""
+  },
+  {
+    "category": "powerbank",
     "model": "PB20C",
     "name": "小云宝双线 20000mAh",
     "variants": [
